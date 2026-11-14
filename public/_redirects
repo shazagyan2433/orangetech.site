@@ -1,0 +1,3 @@
+# Static multi-section bio site (not a client-side router SPA).
+# Uncomment below only if you add hash-less SPA routing later:
+# /*    /index.html   200

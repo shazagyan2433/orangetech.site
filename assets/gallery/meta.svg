@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B0F19"/>
+      <stop offset="100%" style="stop-color:#1a2744"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect x="24" y="24" width="352" height="200" rx="12" fill="#111827" stroke="#1877F2" stroke-width="2" opacity="0.9"/>
+  <text x="40" y="56" fill="#1877F2" font-family="system-ui" font-size="14" font-weight="700">Meta Ads Manager</text>
+  <polyline points="40,180 80,140 120,150 160,90 200,110 240,70 280,85 320,50 360,60" fill="none" stroke="#FF6B00" stroke-width="3"/>
+  <circle cx="360" cy="60" r="6" fill="#FF6B00"/>
+  <text x="40" y="260" fill="#94a3b8" font-family="system-ui" font-size="12">Campaign ROAS +340%</text>
+</svg>

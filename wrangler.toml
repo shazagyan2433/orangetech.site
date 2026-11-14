@@ -1,0 +1,3 @@
+# Optional: deploy with `npx wrangler pages deploy dist`
+name = "orange-tech-bio"
+pages_build_output_dir = "dist"

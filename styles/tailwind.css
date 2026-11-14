@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", "Vazirmatn", system-ui, -apple-system, sans-serif;
+    letter-spacing: normal;
+  }
+
+  [dir="rtl"],
+  :lang(ckb),
+  :lang(ku),
+  :lang(ar) {
+    font-family: "Vazirmatn", "Plus Jakarta Sans", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .section-title,
+  .social-section-title,
+  .payments-section-title,
+  .lux-title,
+  .social-card-title {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    letter-spacing: normal;
+  }
+
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] .section-title,
+  [dir="rtl"] .social-section-title,
+  [dir="rtl"] .payments-section-title,
+  [dir="rtl"] .lux-title,
+  [dir="rtl"] .social-card-title {
+    font-family: "Vazirmatn", "Plus Jakarta Sans", sans-serif;
+  }
+}

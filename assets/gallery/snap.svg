@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#0B0F19"/>
+  <rect x="24" y="24" width="352" height="252" rx="12" fill="#111827"/>
+  <text x="40" y="56" fill="#FFFC00" font-family="system-ui" font-size="14" font-weight="700">Snapchat Ads</text>
+  <path d="M60 200 Q120 120 200 160 T340 100" fill="none" stroke="#FFFC00" stroke-width="2" opacity="0.8"/>
+  <path d="M60 220 Q140 150 220 190 T360 130" fill="none" stroke="#FF6B00" stroke-width="2"/>
+  <text x="40" y="250" fill="#94a3b8" font-family="system-ui" font-size="12">Swipe-ups +62%</text>
+</svg>

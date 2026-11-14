@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#0B0F19"/>
+  <rect x="28" y="28" width="344" height="244" rx="12" fill="#0f172a" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="48" y="60" fill="#f1f5f9" font-family="system-ui" font-size="14" font-weight="700">Monthly Report</text>
+  <line x1="48" y1="80" x2="352" y2="80" stroke="#334155" stroke-width="1"/>
+  <text x="48" y="110" fill="#94a3b8" font-family="system-ui" font-size="11">Spend</text>
+  <text x="320" y="110" text-anchor="end" fill="#FF6B00" font-family="system-ui" font-size="11" font-weight="700">$12,400</text>
+  <text x="48" y="140" fill="#94a3b8" font-family="system-ui" font-size="11">Conversions</text>
+  <text x="320" y="140" text-anchor="end" fill="#00D4FF" font-family="system-ui" font-size="11" font-weight="700">1,847</text>
+  <text x="48" y="170" fill="#94a3b8" font-family="system-ui" font-size="11">CPA</text>
+  <text x="320" y="170" text-anchor="end" fill="#f1f5f9" font-family="system-ui" font-size="11" font-weight="700">$6.71</text>
+  <rect x="48" y="200" width="304" height="8" rx="4" fill="#1e293b"/>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#FF6B00"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs>
+  <rect x="48" y="200" width="240" height="8" rx="4" fill="url(#g)"/>
+</svg>

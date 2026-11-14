@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#0B0F19"/>
+  <text x="40" y="50" fill="#00D4FF" font-family="system-ui" font-size="13" font-weight="700">ROAS Dashboard</text>
+  <circle cx="200" cy="155" r="70" fill="none" stroke="#1e293b" stroke-width="16"/>
+  <circle cx="200" cy="155" r="70" fill="none" stroke="#FF6B00" stroke-width="16" stroke-dasharray="320 440" stroke-linecap="round" transform="rotate(-90 200 155)"/>
+  <text x="200" y="162" text-anchor="middle" fill="#FF6B00" font-family="system-ui" font-size="28" font-weight="800">5.2x</text>
+  <text x="200" y="260" text-anchor="middle" fill="#94a3b8" font-family="system-ui" font-size="12">Return on ad spend</text>
+</svg>

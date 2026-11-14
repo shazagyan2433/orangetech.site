@@ -1,0 +1,20 @@
+node_modules/
+dist/
+assets/c__*
+.env
+.env.local
+.env.*.local
+
+# User uploads on VPS — never commit real images
+uploads/*
+!uploads/.gitkeep
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Drizzle local state
+server/db/migrations/.cache
+server/db/dev-store.json
