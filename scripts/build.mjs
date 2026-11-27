@@ -81,6 +81,27 @@ async function minifyStyleCss(layers) {
     }
   }
 
+  for (const img of [
+    "feedback-1.jpg",
+    "feedback-2.jpg",
+    "feedback-3.jpg",
+    "feedback-4.jpg",
+    "feedback-5.jpg",
+    "feedback-6.jpg",
+    "feedback-7.jpg",
+    "feedback-8.jpg",
+    "feedback-9.jpg",
+    "feedback-10.jpg",
+    "feedback-intro.jpg",
+    "placeholder.svg",
+  ]) {
+    try {
+      await fs.access(path.join(root, "assets", "feedback", img));
+    } catch {
+      console.warn(`[build] WARNING: missing campaign asset assets/feedback/${img}`);
+    }
+  }
+
   const result = await postcss([autoprefixer, cssnano({ preset: "default" })]).process(input, {
     from: path.join(root, "style.css"),
   });

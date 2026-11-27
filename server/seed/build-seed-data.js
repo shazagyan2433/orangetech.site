@@ -1,4 +1,5 @@
 import { triplet, translations } from "./translations.js";
+import { CAMPAIGN_PROOF_RECORDS } from "../../shared/campaign-proof-records.js";
 
 const WHATSAPP_URL = "https://wa.me/9647739790043";
 const TELEGRAM_URL = "https://t.me/+9647739790043";
@@ -94,15 +95,15 @@ export function createInitialStoreState() {
     },
   ];
 
-  const projects = PROJECT_IMAGES.map((item, index) => ({
-    id: index + 1,
-    sortOrder: index,
-    title: triplet(item.caption),
-    description: { ku: "", ar: "", en: "" },
-    caption: triplet(item.caption),
-    imageUrl: item.image,
-    category: "campaign",
-    liveUrl: null,
+  const projects = CAMPAIGN_PROOF_RECORDS.map((record) => ({
+    id: record.id,
+    sortOrder: record.sortOrder,
+    title: record.title,
+    description: record.description,
+    caption: record.caption,
+    imageUrl: record.imageUrl,
+    category: record.category,
+    liveUrl: record.liveUrl,
     createdAt: now(),
     updatedAt: now(),
   }));

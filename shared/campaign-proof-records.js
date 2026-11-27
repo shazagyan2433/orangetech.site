@@ -1,0 +1,115 @@
+/**
+ * Canonical campaign proof cards — single source for seed, DB patch, and UI fallback.
+ * Image paths live under assets/feedback/ (committed to Git, copied to dist/ on build).
+ */
+export const CAMPAIGN_PROOF_TITLE = {
+  ku: "ئەنجامی سپۆنسەر",
+  ar: "نتيجة الرعاية",
+  en: "Sponsor result",
+};
+
+const emptyDesc = { ku: "", ar: "", en: "" };
+
+/** @type {Array<{ id: number; sortOrder: number; title: object; description: object; caption: object; imageUrl: string; category: string; liveUrl: null }>} */
+export const CAMPAIGN_PROOF_RECORDS = [
+  {
+    id: 1,
+    sortOrder: 0,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-7.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 2,
+    sortOrder: 1,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-1.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 3,
+    sortOrder: 2,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-2.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 4,
+    sortOrder: 3,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-3.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 5,
+    sortOrder: 4,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-4.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 6,
+    sortOrder: 5,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-5.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 7,
+    sortOrder: 6,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-6.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 8,
+    sortOrder: 7,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-intro.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 9,
+    sortOrder: 8,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-8.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+  {
+    id: 10,
+    sortOrder: 9,
+    title: { ...CAMPAIGN_PROOF_TITLE },
+    description: { ...emptyDesc },
+    caption: { ...CAMPAIGN_PROOF_TITLE },
+    imageUrl: "assets/feedback/feedback-9.jpg",
+    category: "campaign",
+    liveUrl: null,
+  },
+];

@@ -5,6 +5,7 @@ import { initScrollLinkedMotion, prepare3DCardShells } from "./scroll-linked.js"
 import { initServicesSequentialReveal } from "./services-sequential-reveal.js";
 import { initPaymentsSequentialReveal } from "./payments-sequential-reveal.js";
 import { initTrustManifestReveal } from "./trust-manifest-reveal.js";
+import { CAMPAIGN_PROOF_RECORDS } from "./shared/campaign-proof-records.js";
 
 let PHONE_RAW = "07515453655";
 let WHATSAPP_URL = "https://wa.me/9647739790043";
@@ -2052,11 +2053,19 @@ function feedbackProofCardHtml(project, index) {
         </div>`;
 }
 
+function normalizeCampaignProjects(rows) {
+  if (!Array.isArray(rows)) return [];
+  return rows.filter((p) => p && typeof p.imageUrl === "string" && p.imageUrl.trim().length > 0);
+}
+
 function renderProjectsFromApi(projects) {
   const stage = document.getElementById("feedback-parallax-stage");
-  if (!stage || !Array.isArray(projects) || !projects.length) return;
+  if (!stage) return;
 
-  const html = projects.map((p, i) => feedbackProofCardHtml(p, i)).join("");
+  let list = normalizeCampaignProjects(projects);
+  if (!list.length) list = CAMPAIGN_PROOF_RECORDS;
+
+  const html = list.map((p, i) => feedbackProofCardHtml(p, i)).join("");
   let legacy = document.getElementById("feedback-track");
   if (!legacy) {
     legacy = document.createElement("div");

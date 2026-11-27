@@ -1,6 +1,6 @@
 /**
- * Sync campaign proof titles from seed into projects (ids 1–10).
- * Run: node server/seed/patch-feedback-projects.js
+ * Upserts all campaign proof projects (ids 1–10) into PostgreSQL.
+ * Run: npm run db:patch-feedbacks
  */
 import "dotenv/config";
 import path from "node:path";
@@ -8,42 +8,74 @@ import { fileURLToPath } from "node:url";
 import { eq } from "drizzle-orm";
 import { db, pool } from "../db/index.js";
 import { projects } from "../db/schema.js";
-import { createInitialStoreState } from "./build-seed-data.js";
+import { CAMPAIGN_PROOF_RECORDS, CAMPAIGN_PROOF_TITLE } from "../../shared/campaign-proof-records.js";
 
-const PROOF_TITLE = {
-  ku: "ئەنجامی سپۆنسەر",
-  ar: "نتيجة الرعاية",
-  en: "Sponsor result",
-};
+function toRow(record) {
+  return {
+    sortOrder: record.sortOrder,
+    title: record.title,
+    description: record.description,
+    caption: record.caption,
+    imageUrl: record.imageUrl,
+    category: record.category,
+    liveUrl: record.liveUrl,
+    updatedAt: new Date(),
+  };
+}
+
+async function upsertCampaignProof(record) {
+  const payload = toRow(record);
+  const [existing] = await db.select({ id: projects.id }).from(projects).where(eq(projects.id, record.id)).limit(1);
+  if (existing) {
+    await db.update(projects).set(payload).where(eq(projects.id, record.id));
+    return "updated";
+  }
+  await db.insert(projects).values({
+    id: record.id,
+    ...payload,
+    createdAt: new Date(),
+  });
+  return "inserted";
+}
+
+async function syncIdSequence() {
+  if (!pool) return;
+  await pool.query(`SELECT setval(pg_get_serial_sequence('projects', 'id'), (SELECT COALESCE(MAX(id), 1) FROM projects))`);
+}
 
 async function main() {
-  const seedProjects = createInitialStoreState().projects;
   if (!db) {
     console.error("No DATABASE_URL — update server/db/dev-store.json instead.");
     process.exit(0);
   }
+
+  let inserted = 0;
+  let updated = 0;
+
+  for (const record of CAMPAIGN_PROOF_RECORDS) {
+    const action = await upsertCampaignProof(record);
+    if (action === "inserted") inserted += 1;
+    else updated += 1;
+    console.log(`[patch] ${action} project id=${record.id} image=${record.imageUrl} ku=${record.title.ku}`);
+  }
+
   if (pool) {
     await pool.query(
       `UPDATE projects SET
         title = jsonb_set(jsonb_set(jsonb_set(title, '{ku}', $1::jsonb), '{ar}', $2::jsonb), '{en}', $3::jsonb),
         caption = jsonb_set(jsonb_set(jsonb_set(caption, '{ku}', $1::jsonb), '{ar}', $2::jsonb), '{en}', $3::jsonb),
         updated_at = NOW()
-       WHERE category = 'campaign' OR id <= 10`,
-      [JSON.stringify(PROOF_TITLE.ku), JSON.stringify(PROOF_TITLE.ar), JSON.stringify(PROOF_TITLE.en)]
+       WHERE category = 'campaign'`,
+      [
+        JSON.stringify(CAMPAIGN_PROOF_TITLE.ku),
+        JSON.stringify(CAMPAIGN_PROOF_TITLE.ar),
+        JSON.stringify(CAMPAIGN_PROOF_TITLE.en),
+      ]
     );
-    console.log("[patch] bulk-updated all campaign proof titles");
   }
-  for (const p of seedProjects) {
-    await db
-      .update(projects)
-      .set({
-        title: p.title,
-        caption: p.caption,
-        updatedAt: new Date(),
-      })
-      .where(eq(projects.id, p.id));
-    console.log(`[patch] project id=${p.id} ku=${p.title.ku}`);
-  }
+
+  await syncIdSequence();
+  console.log(`Patched campaign proofs: ${inserted} inserted, ${updated} updated (${CAMPAIGN_PROOF_RECORDS.length} total).`);
   await pool?.end();
 }
 
