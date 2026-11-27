@@ -7,16 +7,16 @@ export function CampaignDashboard({ onImageClick }) {
   const scrollContainerRef = useRef(null);
 
   const proofs = [
-    { src: "assets/feedback/feedback-7.jpg", caption: "ئەنجامی کەمپەینی بەهێز", platform: "Meta Ads", spend: "$110.00", conv: "1,840", cost: "$0.03" },
-    { src: "assets/feedback/feedback-1.jpg", caption: "ئەنجامی کەمپەینی فرۆش ١", platform: "TikTok Ads", spend: "$85.00", conv: "2,150", cost: "$0.02" },
-    { src: "assets/feedback/feedback-2.jpg", caption: "ئەنجامی سپۆنسەری سەرکەوتوو ٢", platform: "Snapchat Ads", spend: "$240.00", conv: "4,600", cost: "$0.04" },
-    { src: "assets/feedback/feedback-3.jpg", caption: "ئەنجامی کەمپەینی بەرفراوان ٣", platform: "Meta Ads", spend: "$95.00", conv: "1,920", cost: "$0.03" },
-    { src: "assets/feedback/feedback-4.jpg", caption: "ئەنجامی سپۆنسەری بەهێز ٤", platform: "TikTok Ads", spend: "$150.00", conv: "3,100", cost: "$0.03" },
-    { src: "assets/feedback/feedback-5.jpg", caption: "ئەنجامی سپۆنسەری تیکتۆک ٥", platform: "Meta Ads", spend: "$180.00", conv: "3,850", cost: "$0.02" },
-    { src: "assets/feedback/feedback-6.jpg", caption: "ئەنجامی فرۆشتنی بەردەوام ٦", platform: "Snapchat Ads", spend: "$320.00", conv: "6,400", cost: "$0.03" },
-    { src: "assets/feedback/feedback-intro.jpg", caption: "ئاماری کڕیارانی بەڕێز", platform: "Meta Ads", spend: "$135.00", conv: "2,780", cost: "$0.04" },
-    { src: "assets/feedback/feedback-8.jpg", caption: "ئەنجامی سپۆنسەری مێتا ٨", platform: "TikTok Ads", spend: "$75.00", conv: "1,450", cost: "$0.03" },
-    { src: "assets/feedback/feedback-9.jpg", caption: "ئەنجامی کەمپەینی سناپچات ٩", platform: "Meta Ads", spend: "$210.00", conv: "4,200", cost: "$0.03" },
+    { src: "assets/feedback/feedback-7.jpg", caption: "ئەنجامی سپۆنسەر", platform: "Meta Ads", spend: "$110.00", conv: "1,840", cost: "$0.03" },
+    { src: "assets/feedback/feedback-1.jpg", caption: "ئەنجامی سپۆنسەر", platform: "TikTok Ads", spend: "$85.00", conv: "2,150", cost: "$0.02" },
+    { src: "assets/feedback/feedback-2.jpg", caption: "ئەنجامی سپۆنسەر", platform: "Snapchat Ads", spend: "$240.00", conv: "4,600", cost: "$0.04" },
+    { src: "assets/feedback/feedback-3.jpg", caption: "ئەنجامی سپۆنسەر", platform: "Meta Ads", spend: "$95.00", conv: "1,920", cost: "$0.03" },
+    { src: "assets/feedback/feedback-4.jpg", caption: "ئەنجامی سپۆنسەر", platform: "TikTok Ads", spend: "$150.00", conv: "3,100", cost: "$0.03" },
+    { src: "assets/feedback/feedback-5.jpg", caption: "ئەنجامی سپۆنسەر", platform: "Meta Ads", spend: "$180.00", conv: "3,850", cost: "$0.02" },
+    { src: "assets/feedback/feedback-6.jpg", caption: "ئەنجامی سپۆنسەر", platform: "Snapchat Ads", spend: "$320.00", conv: "6,400", cost: "$0.03" },
+    { src: "assets/feedback/feedback-intro.jpg", caption: "ئەنجامی سپۆنسەر", platform: "Meta Ads", spend: "$135.00", conv: "2,780", cost: "$0.04" },
+    { src: "assets/feedback/feedback-8.jpg", caption: "ئەنجامی سپۆنسەر", platform: "TikTok Ads", spend: "$75.00", conv: "1,450", cost: "$0.03" },
+    { src: "assets/feedback/feedback-9.jpg", caption: "ئەنجامی سپۆنسەر", platform: "Meta Ads", spend: "$210.00", conv: "4,200", cost: "$0.03" },
   ];
 
   const handleScroll = (direction) => {

@@ -1,0 +1,53 @@
+/* Fixed static site background — zero scroll-linked JS motion (200Hz flicker safe) */
+
+.scroll-arch-background {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  pointer-events: none;
+  overflow: hidden;
+  isolation: isolate;
+  transform: none !important;
+}
+
+.scroll-arch-background--static .scroll-arch-base--static {
+  position: absolute;
+  inset: 0;
+  background-color: #07090f;
+  background-image: radial-gradient(
+    ellipse 80% 50% at 50% -10%,
+    rgba(255, 107, 0, 0.14),
+    transparent 72%
+  );
+  transform: none !important;
+}
+
+html.scroll-visuals-static {
+  --scroll-p: 0 !important;
+}
+
+html.scroll-visuals-static .ambient-bg,
+html.scroll-visuals-static .ambient-wash,
+html.scroll-visuals-static .horizon-glow,
+html.scroll-visuals-static .bg-backplate {
+  transform: none !important;
+  opacity: 1;
+}
+
+html.scroll-visuals-static .ambient-wash--warm {
+  opacity: 0.35;
+}
+
+html.scroll-visuals-static .ambient-wash--ember {
+  opacity: 0.22;
+}
+
+html.scroll-visuals-static .cursor-spotlight {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-arch-background {
+    transform: none !important;
+  }
+}

@@ -1,0 +1,36 @@
+/* Keep card CTAs above decorative layers and scroll transforms */
+
+.course-banner,
+.course-banner-wrap,
+.course-banner-overlay,
+.badge-status-glow,
+.floating-3d-icon,
+.course-tech-card .course-banner img,
+.course-tech-card .course-banner-img {
+  pointer-events: none;
+}
+
+.course-tech-card > .p-6,
+.course-card-body {
+  position: relative;
+  z-index: 4;
+}
+
+.card-action-btn,
+.btn-enroll-course,
+.btn-service-info,
+.btn-open-service-modal,
+.btn-service-cta-primary {
+  position: relative;
+  z-index: 20;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.service-tech-card .card-action-btn,
+.bento-card-actions .card-action-btn {
+  position: relative;
+  z-index: 20;
+  pointer-events: auto;
+}

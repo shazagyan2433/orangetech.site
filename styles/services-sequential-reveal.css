@@ -1,0 +1,100 @@
+/* Services cards — compact grid + diagonal scroll cascade (no sticky void) */
+
+.services-cards-showcase {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+  position: relative;
+}
+
+@media (min-width: 640px) {
+  .services-cards-showcase {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .services-cards-showcase {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+#section-services .services-cards-grid.services-equal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start !important;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  #section-services .services-cards-grid.services-equal-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+#section-services .service-tech-card.is-seq-cascade {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  overflow: visible;
+  opacity: 0;
+  transform: none !important;
+}
+
+#section-services .service-tech-card.is-seq-cascade.is-seq-settled {
+  opacity: 1 !important;
+}
+
+.service-seq-reveal {
+  display: flex;
+  flex-direction: column;
+  gap: inherit;
+  width: 100%;
+  min-height: 0;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(180deg, #141a2c 0%, #0d111e 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: translate3d(24px, -45px, 0) rotate(-4deg);
+  transform-origin: 88% 0%;
+  will-change: transform, opacity;
+}
+
+html[dir="rtl"] .service-seq-reveal {
+  transform-origin: 12% 0%;
+}
+
+.service-seq-reveal,
+.service-seq-reveal * {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+.service-seq-reveal,
+.service-seq-reveal * {
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #section-services .service-tech-card.is-seq-cascade {
+    opacity: 1 !important;
+  }
+
+  .service-seq-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

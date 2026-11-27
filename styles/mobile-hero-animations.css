@@ -1,0 +1,151 @@
+/* Hero programming atmosphere — mobile (≤900px), parity with desktop at smaller scale */
+
+@media (max-width: 900px) {
+  #home .hero-code-scene {
+    opacity: 0.92;
+    z-index: 0;
+    mask-image: radial-gradient(
+      ellipse 105% 88% at 50% 38%,
+      transparent 0%,
+      rgba(0, 0, 0, 0.35) 22%,
+      #000 48%,
+      transparent 92%
+    );
+    -webkit-mask-image: radial-gradient(
+      ellipse 105% 88% at 50% 38%,
+      transparent 0%,
+      rgba(0, 0, 0, 0.35) 22%,
+      #000 48%,
+      transparent 92%
+    );
+  }
+
+  #home .hero-code-scene__ambient {
+    filter: blur(34px);
+    -webkit-filter: blur(34px);
+    opacity: var(--hero-ambient-op, 0.82);
+    animation: hero-ambient-breathe 11s ease-in-out infinite;
+  }
+
+  #home .hero-code-scene__grid {
+    opacity: 0.24;
+    background-size: 26px 26px;
+    animation: hero-code-grid-drift 22s linear infinite;
+  }
+
+  #home .hero-code-scene__trails {
+    opacity: 0.88;
+    inset: 4% 0 8%;
+    height: 88%;
+  }
+
+  #home .hero-light-trail {
+    opacity: 0.62;
+    stroke-width: 1.8;
+    animation: hero-trail-flow 14s ease-in-out infinite;
+  }
+
+  #home .hero-light-trail--soft {
+    opacity: 0.42;
+    stroke-width: 2.4;
+    animation: hero-trail-flow 16s ease-in-out infinite;
+    animation-delay: -4.5s;
+  }
+
+  #home .hero-light-trail--fine {
+    opacity: 0.5;
+    stroke-width: 1px;
+    animation: hero-trail-flow 18s ease-in-out infinite;
+    animation-delay: -8s;
+  }
+
+  #home .hero-code-scene__circuits {
+    opacity: 0.68;
+  }
+
+  #home .hero-circuit-line {
+    stroke-width: 0.9;
+    animation: hero-circuit-draw 12s ease-in-out infinite;
+  }
+
+  #home .hero-circuit-node {
+    animation: hero-circuit-pulse 4s ease-in-out infinite;
+  }
+
+  #home .hero-code-glyphs {
+    display: block;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph {
+    font-size: clamp(0.72rem, 3.6vw, 1.05rem);
+    opacity: 0.58;
+    animation: hero-glyph-float 9s ease-in-out infinite;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph:nth-child(1) {
+    left: 3%;
+    top: 16%;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph:nth-child(2) {
+    left: 4%;
+    top: 80%;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph--term {
+    left: 2%;
+    top: 64%;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph:nth-child(4) {
+    left: 6%;
+    top: 34%;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph:nth-child(5) {
+    left: 2%;
+    top: 88%;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph--ghost {
+    display: block;
+    right: 3%;
+    left: auto;
+    top: 20%;
+    opacity: 0.44;
+  }
+
+  #home .hero-code-particles {
+    display: block;
+  }
+
+  .hero-code-particle {
+    opacity: 0.42;
+    animation: hero-code-particle-rise calc(var(--dur, 10) * 1s) linear infinite;
+  }
+
+  #home .hero-emblem-wrap,
+  #home .status-badge-available,
+  #home .hero-copy-stage,
+  .hero-executive .hero-cta-row {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 900px) and (prefers-reduced-motion: reduce) {
+  #home .hero-code-scene__ambient,
+  #home .hero-code-scene__grid,
+  #home .hero-light-trail,
+  #home .hero-circuit-line,
+  #home .hero-circuit-node,
+  #home .hero-code-glyphs .hero-code-glyph,
+  .hero-code-particle {
+    animation: none !important;
+  }
+
+  #home .hero-light-trail,
+  #home .hero-circuit-line {
+    stroke-dashoffset: 0;
+  }
+}

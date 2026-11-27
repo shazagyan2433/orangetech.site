@@ -1,0 +1,109 @@
+/* Desktop animation richness — min-width 901px only (mobile rules stay in mobile-responsive.css) */
+
+@media (min-width: 901px) {
+  #home .hero-code-scene {
+    opacity: 1;
+    mask-image: radial-gradient(ellipse 115% 92% at 50% 40%, #000 58%, transparent 94%);
+    -webkit-mask-image: radial-gradient(ellipse 115% 92% at 50% 40%, #000 58%, transparent 94%);
+  }
+
+  #home .hero-code-scene__ambient {
+    filter: blur(54px);
+    -webkit-filter: blur(54px);
+    opacity: var(--hero-ambient-op, 0.9);
+    animation: hero-ambient-breathe 11s ease-in-out infinite;
+  }
+
+  #home .hero-code-scene__grid {
+    opacity: 0.28;
+    animation: hero-code-grid-drift 22s linear infinite;
+  }
+
+  #home .hero-code-scene__trails {
+    opacity: 1;
+  }
+
+  #home .hero-light-trail {
+    opacity: 0.82;
+    animation: hero-trail-flow 14s ease-in-out infinite;
+  }
+
+  #home .hero-light-trail--soft {
+    opacity: 0.55;
+    animation: hero-trail-flow 16s ease-in-out infinite;
+    animation-delay: -4.5s;
+  }
+
+  #home .hero-light-trail--fine {
+    opacity: 0.65;
+    animation: hero-trail-flow 18s ease-in-out infinite;
+    animation-delay: -8s;
+  }
+
+  #home .hero-code-scene__circuits {
+    opacity: 0.78;
+  }
+
+  #home .hero-circuit-line {
+    animation: hero-circuit-draw 12s ease-in-out infinite;
+  }
+
+  #home .hero-code-glyphs {
+    display: block;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph {
+    opacity: 0.72;
+    animation: hero-glyph-float 9s ease-in-out infinite;
+  }
+
+  #home .hero-code-glyphs .hero-code-glyph--ghost {
+    display: block;
+    opacity: 0.48;
+  }
+
+  #home .hero-code-particles {
+    display: block;
+  }
+
+  .hero-code-particle {
+    opacity: 0.55;
+    animation: hero-code-particle-rise calc(var(--dur, 10) * 1s) linear infinite;
+  }
+
+  html.motion .section-block.section-stage .section-head {
+    transition:
+      opacity 0.5s ease,
+      transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  html.motion .section-block.section-stage:not(.is-revealed) .section-head {
+    opacity: 0.5;
+    transform: translate3d(0, 28px, 0) scale(0.985);
+  }
+
+  html.motion .section-block.section-stage.is-revealed .section-head {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  html.motion .section-block.section-stage.is-scroll-lit {
+    border-color: rgba(255, 107, 0, 0.12);
+  }
+}
+
+@media (min-width: 901px) and (prefers-reduced-motion: reduce) {
+  #home .hero-code-scene__ambient,
+  #home .hero-code-scene__grid,
+  #home .hero-light-trail,
+  #home .hero-circuit-line,
+  #home .hero-code-glyphs .hero-code-glyph,
+  .hero-code-particle {
+    animation: none !important;
+  }
+
+  #home .hero-light-trail,
+  #home .hero-circuit-line {
+    stroke-dashoffset: 0;
+  }
+}

@@ -1,0 +1,119 @@
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="0" data-i18n-caption="galleryIntro" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-7.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-7.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="galleryIntro">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="1" data-i18n-caption="gallery1" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-1.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-1.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery1">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="2" data-i18n-caption="gallery2" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-2.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-2.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery2">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="3" data-i18n-caption="gallery3" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-3.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-3.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery3">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="4" data-i18n-caption="gallery4" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-4.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-4.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery4">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="5" data-i18n-caption="gallery5" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-5.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-5.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery5">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="6" data-i18n-caption="gallery6" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-6.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-6.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery6">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="7" data-i18n-caption="gallery7" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-intro.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-intro.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery7">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="8" data-i18n-caption="gallery8" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-8.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-8.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery8">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="9" data-i18n-caption="gallery9" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-9.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-9.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery9">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>

@@ -8,6 +8,8 @@
     "dev": "node --watch server/index.js",
     "db:push": "drizzle-kit push",
     "db:seed": "node server/db/seed.js",
+    "db:patch-courses": "node server/seed/patch-course-packages.js",
+    "db:patch-feedbacks": "node server/seed/patch-feedback-projects.js",
     "preview": "npm run build && node server/index.js"
   },
   "devDependencies": {
@@ -27,6 +29,7 @@
     "helmet": "^8.0.0",
     "jsonwebtoken": "^9.0.2",
     "lucide": "^0.469.0",
+    "motion": "^14.14.0",
     "multer": "^1.4.5-lts.1",
     "pg": "^8.13.1"
   }

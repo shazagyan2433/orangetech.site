@@ -1,0 +1,31 @@
+/* Hero logo — no glow/halos; sharp mark on site background only */
+
+.hero-logo-stage,
+.hero-logo-aura {
+  display: none !important;
+}
+
+.hero-emblem-wrap {
+  min-height: 0 !important;
+  padding: 0.35rem 0 0.5rem !important;
+  margin: 0.5rem auto 0.75rem !important;
+}
+
+#home .hero-logo-frame {
+  animation: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  background: #0a0d14 !important;
+  box-shadow: none !important;
+}
+
+#home .hero-logo-frame::before,
+#home .hero-logo-frame::after,
+.hero-logo-frame::before,
+.hero-logo-frame::after {
+  display: none !important;
+  content: none !important;
+}
+
+#home .hero-logo-frame img {
+  filter: none !important;
+}

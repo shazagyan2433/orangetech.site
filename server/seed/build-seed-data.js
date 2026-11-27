@@ -115,7 +115,7 @@ export function createInitialStoreState() {
       name: triplet("course1Title"),
       description: triplet("course1Desc"),
       badgeText: triplet("course1Badge"),
-      price: null,
+      price: "150000",
       currency: "IQD",
       features: [
         { ku: "AI Agents", ar: "AI Agents", en: "AI Agents" },
@@ -138,7 +138,7 @@ export function createInitialStoreState() {
       name: triplet("course2Title"),
       description: triplet("course2Desc"),
       badgeText: triplet("course2Badge"),
-      price: null,
+      price: "100000",
       currency: "IQD",
       features: [
         { ku: "Pixel Setup", ar: "Pixel Setup", en: "Pixel Setup" },
@@ -161,7 +161,7 @@ export function createInitialStoreState() {
       name: triplet("course3Title"),
       description: triplet("course3Desc"),
       badgeText: triplet("course3Badge"),
-      price: null,
+      price: "30000",
       currency: "IQD",
       features: [
         { ku: "Official Credits", ar: "Official Credits", en: "Official Credits" },

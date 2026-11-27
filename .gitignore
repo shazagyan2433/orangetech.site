@@ -15,6 +15,9 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Drizzle local state
+# Drizzle local state & DB dumps (never commit secrets or exports)
 server/db/migrations/.cache
 server/db/dev-store.json
+*.dump
+*.sql.backup
+backups/

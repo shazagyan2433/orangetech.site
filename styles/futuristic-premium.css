@@ -1,0 +1,169 @@
+/* Ultra-premium futuristic studio layer — UX polish without touching content */
+
+:root {
+  --scroll-p: 0;
+  --section-reveal: 0;
+  --ambient-neon: rgba(255, 107, 0, 0.14);
+  --ambient-blue: rgba(56, 189, 248, 0.1);
+  --premium-glass: rgba(8, 12, 24, 0.58);
+}
+
+html.motion {
+  --ambient-neon: color-mix(in srgb, #ff6b00 calc(18% + var(--scroll-p, 0) * 12%), transparent);
+  --ambient-blue: color-mix(in srgb, #38bdf8 calc(10% + var(--scroll-p, 0) * 14%), transparent);
+}
+
+.page-shell {
+  background: transparent !important;
+}
+
+.section-stage--dark {
+  background: linear-gradient(
+    180deg,
+    rgba(4, 6, 12, 0.55) 0%,
+    rgba(7, 9, 18, 0.68) 50%,
+    rgba(4, 6, 12, 0.55) 100%
+  ) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 40px 80px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: border-color 0.6s ease, box-shadow 0.6s ease;
+}
+
+.section-stage.is-scroll-lit {
+  border-color: rgba(255, 107, 0, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(56, 189, 248, 0.08),
+    0 0 48px var(--ambient-blue),
+    0 40px 80px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 900px) {
+  html.motion .section-block .section-head {
+    opacity: calc(0.35 + var(--section-reveal, 0) * 0.65);
+    transform: translate3d(0, calc((1 - var(--section-reveal, 0)) * 32px), 0)
+      scale(calc(0.97 + var(--section-reveal, 0) * 0.03));
+    transition: opacity 0.15s linear;
+  }
+
+  html.motion .section-block.is-revealed .section-head {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+html.motion .service-tech-card,
+html.motion .course-tech-card,
+html.motion .payment-glass-card,
+html.motion .hero-stat-glass,
+html.motion .social-hub-card,
+html.motion .bento-service-card {
+  background: var(--premium-glass) !important;
+  backdrop-filter: blur(18px) saturate(1.25) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.25) !important;
+  border: 1px solid rgba(148, 163, 184, 0.14) !important;
+  box-shadow:
+    0 0 0 1px rgba(255, 107, 0, 0.06),
+    0 18px 44px rgba(0, 0, 0, 0.42),
+    0 0 28px rgba(56, 189, 248, 0.05) !important;
+}
+
+html.motion .service-tech-card:hover,
+html.motion .course-tech-card:hover,
+html.motion .payment-glass-card:hover,
+html.motion .hero-stat-glass:hover,
+html.motion .social-hub-card:hover {
+  border-color: rgba(255, 107, 0, 0.38) !important;
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.12),
+    0 12px 40px rgba(255, 107, 0, 0.12),
+    0 24px 56px rgba(0, 0, 0, 0.45) !important;
+}
+
+.hero-section {
+  position: relative;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: auto 10% 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(56, 189, 248, 0.35),
+    rgba(255, 107, 0, 0.5),
+    rgba(168, 85, 247, 0.35),
+    transparent
+  );
+  opacity: calc(0.35 + var(--scroll-p, 0) * 0.5);
+  pointer-events: none;
+}
+
+.header-pill {
+  border-color: rgba(56, 189, 248, 0.12) !important;
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.45),
+    0 0 24px rgba(255, 107, 0, 0.08);
+}
+
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: inset 0 1px 0 rgba(56, 189, 248, 0.06);
+}
+
+html.scroll-visuals-static.motion .section-block .section-head {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+html.scroll-visuals-static.motion .service-tech-card,
+html.scroll-visuals-static.motion .course-tech-card,
+html.scroll-visuals-static.motion .payment-glass-card,
+html.scroll-visuals-static.motion .social-hub-card,
+html.scroll-visuals-static.motion .hero-stat-glass {
+  background: linear-gradient(180deg, #141a2c 0%, #0d111e 100%) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html.scroll-visuals-static .hero-section::after {
+  opacity: 0.35;
+}
+
+html.scroll-visuals-static .section-stage {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.motion .section-block .section-head {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .section-stage--dark {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  html.motion .service-tech-card,
+  html.motion .course-tech-card,
+  html.motion .payment-glass-card,
+  html.motion .hero-stat-glass,
+  html.motion .social-hub-card {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .section-stage--dark {
+    border-radius: 1.25rem;
+    margin-inline: 0.35rem;
+  }
+}

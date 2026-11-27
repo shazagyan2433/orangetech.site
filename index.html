@@ -4,10 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="description" content="Orange Tech | Shazyar Wshyar — Full Stack Developer & Digital Marketing Specialist. Modern web applications, performance sponsoring, courses, and cyber solutions in Kurdistan." />
-  <meta name="theme-color" content="#09090b" />
+  <meta name="theme-color" content="#0C0E14" />
   <meta name="author" content="Shazyar Wshyar — Orange Tech" />
   <meta name="robots" content="index, follow" />
   <title>Orange Tech | شازیار وشیار</title>
+  <script>
+    (function () {
+      try {
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          document.documentElement.classList.add("motion");
+        }
+      } catch (e) {}
+    })();
+  </script>
 
   <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
   <link rel="apple-touch-icon" href="assets/logo.jpg" />
@@ -33,13 +42,13 @@
       theme: {
         extend: {
           colors: {
-            obsidian: "#09090b",
-            deep: "#09090b",
-            neon: "#f97316",
-            neonOrange: "#f97316",
-            neonAmber: "#fb923c",
-            neonGlow: "#ea580c",
-            cyan: "#00D4FF",
+            obsidian: "#0C0E14",
+            deep: "#0F172A",
+            neon: "#FF9A24",
+            neonOrange: "#FF9A24",
+            neonAmber: "#FFB85A",
+            neonGlow: "#FF8A10",
+            cyan: "#6366F1",
           },
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', "Vazirmatn", "sans-serif"],
@@ -52,143 +61,381 @@
 
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="styles/luxury-2026.css" />
+  <link rel="stylesheet" href="styles/cyber-bg-reset.css" />
+  <link rel="stylesheet" href="styles/gcore-2026.css" />
+  <link rel="stylesheet" href="styles/scroll-background.css" />
+  <link rel="stylesheet" href="styles/futuristic-premium.css" />
+  <link rel="stylesheet" href="styles/mobile-brand-hero.css" />
+  <link rel="stylesheet" href="styles/hero-code-scene.css" />
+  <link rel="stylesheet" href="styles/hero-ecosystem-strip.css" />
+  <link rel="stylesheet" href="styles/mobile-responsive.css" />
+  <link rel="stylesheet" href="styles/mobile-hero-animations.css" />
+  <link rel="stylesheet" href="styles/desktop-hero-animations.css" />
+  <link rel="stylesheet" href="styles/logo-clean.css" />
+  <link rel="stylesheet" href="styles/typography-premium.css" />
+  <link rel="stylesheet" href="styles/feedback-proof-modern.css" />
+  <link rel="stylesheet" href="styles/mobile-drawer.css" />
+  <link rel="stylesheet" href="styles/site-header-headroom.css" />
+  <link rel="stylesheet" href="styles/services-trust-cta.css" />
+  <link rel="stylesheet" href="styles/services-sequential-reveal.css" />
+  <link rel="stylesheet" href="styles/scroll-3d-cards.css" />
+  <link rel="stylesheet" href="styles/modal-portal.css" />
+  <link rel="stylesheet" href="styles/card-action-buttons.css" />
 
   <!-- Vendor Icons & Script -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
-<body class="font-sans font-rtl min-h-screen min-h-[100dvh] overflow-x-hidden max-w-[100vw] bg-[#07090e]">
+<body class="font-sans font-rtl min-h-screen min-h-[100dvh] overflow-x-hidden max-w-[100vw] page-shell">
 
-  <!-- 1. Real Automated Animated Background (Moving Cyber-Grid + Aurora Beams + Floating Particles) -->
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="cyber-grid-animated"></div>
-    <div class="aurora-beam aurora-beam--1"></div>
-    <div class="aurora-beam aurora-beam--2"></div>
-    <div class="aurora-beam aurora-beam--3"></div>
-    <canvas id="cyber-canvas"></canvas>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar"></div>
   </div>
 
-  <!-- Site Navigation Header -->
-  <header class="site-header sticky top-0 z-40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="relative">
-          <img src="assets/logo.jpg" alt="Orange Tech" class="w-10 h-10 rounded-xl object-cover ring-1 ring-white/10 shadow-lg" width="40" height="40" />
-          <span class="absolute -bottom-0.5 -right-0.5 flex h-3 w-3">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500 border-2 border-[#09090b]"></span>
-          </span>
-        </div>
-        <div class="flex flex-col">
-          <span class="text-sm font-bold text-white tracking-tight leading-none" data-i18n="brandSubtitle">Orange Tech</span>
-          <span class="text-[11px] font-medium text-slate-400 mt-1" data-i18n="availableDot">بەردەست بۆ کار</span>
-        </div>
-      </div>
+  <div class="bg-backplate" aria-hidden="true"></div>
 
-      <nav class="lang-switch" aria-label="Language Switcher">
-        <button type="button" class="lang-btn active" data-lang="ku">کوردی</button>
-        <button type="button" class="lang-btn" data-lang="ar">عربي</button>
-        <button type="button" class="lang-btn" data-lang="en">English</button>
+  <div id="scroll-arch-background" class="scroll-arch-background scroll-arch-background--static" aria-hidden="true">
+    <div class="scroll-arch-base scroll-arch-base--static"></div>
+  </div>
+
+  <div class="ambient-bg ambient-bg--tech" aria-hidden="true">
+    <div class="ambient-wash ambient-wash--warm"></div>
+    <div class="ambient-wash ambient-wash--ember"></div>
+    <div class="horizon-glow"></div>
+    <div class="cursor-spotlight"></div>
+  </div>
+
+  <div class="header-pill-wrap">
+    <header class="site-header site-header--glass header-pill w-full flex items-center justify-between" aria-label="Site header">
+      <a href="#home" class="site-header-brand site-header-brand--desktop-safe flex items-center gap-2.5 shrink-0" data-scroll-to="home" aria-label="Orange Tech">
+        <img src="assets/logo.jpg" alt="" class="site-header-logo shrink-0 w-10 h-10 rounded-full object-cover" width="40" height="40" decoding="async" />
+        <span class="site-header-brand-text brand-title-split text-lg sm:text-xl font-black tracking-tight whitespace-nowrap flex items-center gap-1.5" dir="ltr">
+          <span class="brand-word-orange">Orange</span><span class="brand-word-tech">Tech</span>
+        </span>
+      </a>
+
+      <nav class="header-nav header-nav--desktop" id="header-nav-desktop" aria-label="Main navigation">
+        <a href="#home" id="btn-home" class="header-nav-link" data-scroll-to="home" data-nav-section="home" data-i18n="navHome">سەرەتا</a>
+        <a href="#section-services" class="header-nav-link" data-scroll-to="section-services" data-nav-section="services" data-i18n="tabServices">خزمەتگوزارییەکان</a>
+        <a href="#section-courses" class="header-nav-link" data-scroll-to="section-courses" data-nav-section="courses" data-i18n="tabCourses">کۆرسەکان</a>
+        <a href="#section-feedbacks" class="header-nav-link" data-scroll-to="section-feedbacks" data-nav-section="feedbacks" data-i18n="tabFeedbacks">ئەنجام</a>
+        <a href="#section-payments" class="header-nav-link" data-scroll-to="section-payments" data-nav-section="payments" data-i18n="tabPayments">پارەدان</a>
       </nav>
+
+      <div class="header-pill-end flex items-center shrink-0">
+        <button type="button" class="header-menu-toggle header-menu-toggle--glass w-11 h-11 shrink-0" id="header-menu-toggle" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Open menu">
+          <i data-lucide="menu" class="header-menu-icon" aria-hidden="true"></i>
+        </button>
+        <nav class="lang-switch lang-switch--header" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="ku">کوردی</button>
+          <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </nav>
+        <a data-href-whatsapp href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="header-nav-link header-nav-link--cta" data-i18n="whatsapp">واتسئاپ</a>
+      </div>
+    </header>
+    <div class="header-pill-progress" aria-hidden="true">
+      <div class="header-pill-progress-bar"></div>
     </div>
-  </header>
+  </div>
 
-  <!-- Main Content Stack -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 w-full min-w-0 relative z-10 pt-4">
-
-    <!-- Hero Section -->
-    <section id="home" class="hero-section max-w-4xl mx-auto reveal-on-scroll">
-      <!-- Available for projects radar pill -->
-      <div>
-        <div class="status-badge-available">
-          <span class="ping-beacon">
-            <span class="ping-wave"></span>
-            <span class="ping-dot"></span>
-          </span>
-          <span data-i18n="availableStatus">ئامادەم بۆ وەرگرتنی پرۆژەی نوێ</span>
+  <div id="mobile-nav-root" class="mobile-nav-root" aria-hidden="true">
+    <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" tabindex="-1"></div>
+    <aside id="mobile-nav-panel" class="mobile-nav-panel" role="dialog" aria-modal="true" aria-labelledby="mobile-drawer-title">
+      <div class="mobile-drawer-inner">
+        <div class="mobile-drawer-header">
+          <button type="button" class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">
+            <i data-lucide="x" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+          <div class="mobile-drawer-brand">
+            <img src="assets/logo.jpg" alt="" class="mobile-drawer-logo" width="36" height="36" />
+            <span id="mobile-drawer-title" class="mobile-drawer-title" data-i18n="brandSubtitle">Orange Tech</span>
+          </div>
+        </div>
+        <nav class="mobile-drawer-nav" id="mobile-drawer-nav" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-drawer-nav-link" data-scroll-to="home" data-nav-section="home">
+            <span class="mobile-drawer-nav-icon"><i data-lucide="home" class="w-4 h-4"></i></span>
+            <span class="mobile-drawer-nav-label" data-i18n="navHome">سەرەتا</span>
+          </a>
+          <a href="#section-services" class="mobile-drawer-nav-link" data-scroll-to="section-services" data-nav-section="services">
+            <span class="mobile-drawer-nav-icon"><i data-lucide="layers" class="w-4 h-4"></i></span>
+            <span class="mobile-drawer-nav-label" data-i18n="tabServices">خزمەتگوزارییەکان</span>
+          </a>
+          <a href="#section-courses" class="mobile-drawer-nav-link" data-scroll-to="section-courses" data-nav-section="courses">
+            <span class="mobile-drawer-nav-icon"><i data-lucide="graduation-cap" class="w-4 h-4"></i></span>
+            <span class="mobile-drawer-nav-label" data-i18n="tabCourses">کۆرسەکان</span>
+          </a>
+          <a href="#section-feedbacks" class="mobile-drawer-nav-link" data-scroll-to="section-feedbacks" data-nav-section="feedbacks">
+            <span class="mobile-drawer-nav-icon"><i data-lucide="bar-chart-2" class="w-4 h-4"></i></span>
+            <span class="mobile-drawer-nav-label" data-i18n="tabFeedbacks">ئەنجام و فیدباک</span>
+          </a>
+          <a href="#section-payments" class="mobile-drawer-nav-link" data-scroll-to="section-payments" data-nav-section="payments">
+            <span class="mobile-drawer-nav-icon"><i data-lucide="credit-card" class="w-4 h-4"></i></span>
+            <span class="mobile-drawer-nav-label" data-i18n="tabPayments">پارەدان</span>
+          </a>
+        </nav>
+        <div class="mobile-drawer-bottom">
+          <div class="mobile-drawer-lang">
+            <nav class="lang-switch lang-switch--drawer" aria-label="Language Switcher">
+              <button type="button" class="lang-btn active" data-lang="ku">کوردی</button>
+              <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+              <button type="button" class="lang-btn" data-lang="en">English</button>
+            </nav>
+          </div>
+          <footer class="mobile-drawer-footer">
+            <a data-href-whatsapp href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="mobile-drawer-wa-cta">
+              <i data-lucide="message-circle" class="w-5 h-5" aria-hidden="true"></i>
+              <span data-i18n="mobileDrawerWa">پەیوەندی ڕاستەوخۆ – واتساپ</span>
+            </a>
+          </footer>
         </div>
       </div>
+    </aside>
+  </div>
 
-      <!-- Avatar with Cyber Glow Ring -->
-      <div class="avatar-ring avatar-ring--premium w-28 h-28 sm:w-36 sm:h-36 mx-auto mb-6">
-        <div class="avatar-ring-inner w-full h-full p-1">
-          <img src="assets/logo.jpg" alt="Shazyar Wshyar - Orange Tech" class="w-full h-full object-cover rounded-full" width="144" height="144" />
+  <main class="site-main content-main main-with-pill max-w-7xl mx-auto px-4 sm:px-6 w-full min-w-0 relative z-10">
+      <section id="home" class="hero-section hero-executive">
+        <div class="hero-code-scene" id="hero-code-scene" aria-hidden="true">
+          <div class="hero-code-scene__ambient" id="hero-code-ambient"></div>
+          <div class="hero-code-scene__grid"></div>
+          <svg class="hero-code-scene__trails" viewBox="0 0 1200 620" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="hero-trail-fusion" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="rgba(255,107,0,0)" />
+                <stop offset="32%" stop-color="rgba(255,140,0,0.45)" />
+                <stop offset="52%" stop-color="rgba(56,189,248,0.4)" />
+                <stop offset="72%" stop-color="rgba(168,85,247,0.35)" />
+                <stop offset="100%" stop-color="rgba(255,107,0,0)" />
+              </linearGradient>
+            </defs>
+            <path class="hero-light-trail" data-trail="0" d="M-40 280 C220 180, 380 380, 620 260 S1020 200, 1240 300" />
+            <path class="hero-light-trail hero-light-trail--soft" data-trail="1" d="M-20 420 C260 340, 480 520, 720 400 S1060 340, 1260 430" />
+            <path class="hero-light-trail hero-light-trail--fine" data-trail="2" d="M0 180 C300 120, 520 240, 760 150 S1100 110, 1220 200" />
+          </svg>
+          <svg class="hero-code-scene__circuits" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path class="hero-circuit-line hero-circuit-line--blend" d="M80 140 H360 M80 140 V300 M360 140 V260 M360 260 H620" />
+            <path class="hero-circuit-line hero-circuit-line--blend" d="M120 420 H420 M420 420 V560 M420 560 H760 M180 560 V680" />
+            <path class="hero-circuit-line hero-circuit-line--blend" d="M920 120 H1080 M920 120 V280 M1080 200 H1180" />
+            <circle class="hero-circuit-node" cx="360" cy="140" r="2.5" />
+            <circle class="hero-circuit-node" cx="420" cy="420" r="2.5" />
+            <circle class="hero-circuit-node" cx="920" cy="120" r="2.5" />
+          </svg>
+          <div class="hero-code-glyphs">
+            <span class="hero-code-glyph" data-depth="0.55" data-drift="1">&lt;/&gt;</span>
+            <span class="hero-code-glyph" data-depth="0.85" data-drift="-1">{ }</span>
+            <span class="hero-code-glyph hero-code-glyph--term" data-depth="1.1" data-drift="1">&gt;_</span>
+            <span class="hero-code-glyph hero-code-glyph--sub" data-depth="0.65" data-drift="-1">fn()</span>
+            <span class="hero-code-glyph hero-code-glyph--sub" data-depth="0.95" data-drift="1">API</span>
+            <span class="hero-code-glyph hero-code-glyph--sub hero-code-glyph--ghost" data-depth="0.5" data-drift="-1">const</span>
+          </div>
+          <div class="hero-code-particles" id="hero-code-particles" aria-hidden="true"></div>
+        </div>
+        <div class="status-badge-available hero-agency-badge">
+          <span class="ping-beacon"><span class="ping-dot"></span></span>
+          <span data-i18n="heroAgencyBadge">ئاژانسی دیجیتاڵی و تەکنەلۆژیای پێشکەوتوو</span>
+        </div>
+
+        <div class="hero-emblem-wrap">
+          <div class="hero-logo-frame w-24 h-24 sm:w-28 sm:h-28 mx-auto shrink-0">
+            <img id="hero-avatar" src="assets/logo.jpg" alt="Orange Tech" class="w-full h-full object-cover rounded-full" width="112" height="112" />
+          </div>
+        </div>
+
+        <div class="hero-copy-stage">
+        <p class="hero-eyebrow" data-i18n="availableStatus">ئامادەم بۆ وەرگرتنی پرۆژەی نوێ</p>
+        <h1 class="hero-headline hero-headline--gradient" data-i18n="heroName">شازیار وشیار — Orange Tech</h1>
+        <p class="hero-subheadline" data-i18n="badge">گەشەپێدەری فول ستاک و پسپۆڕی بازاڕکردنی دیجیتاڵ</p>
+
+        <div class="hero-service-pills" id="hero-service-pills" aria-label="Core services">
+          <button type="button" class="hero-pill-tag" data-scroll-to="section-services">Full-Stack Web &amp; Apps</button>
+          <button type="button" class="hero-pill-tag" data-scroll-to="section-courses">Meta &amp; TikTok Ads</button>
+          <button type="button" class="hero-pill-tag" data-scroll-to="section-services">AI Automation</button>
+        </div>
+
+        <div class="hero-stats-strip" id="hero-stats-strip" aria-label="Agency statistics">
+          <div class="hero-stat-glass">
+            <span class="hero-stat-value" data-hero-stat="0" data-count="250" data-prefix="+">+250</span>
+            <span class="hero-stat-label" data-i18n="heroStat1Label">خوێندکاری ڕاهێنراو</span>
+          </div>
+          <div class="hero-stat-glass">
+            <span class="hero-stat-value" data-hero-stat="1" data-count="500" data-prefix="+">+500</span>
+            <span class="hero-stat-label" data-i18n="heroStat3Label">کەمپەینی سپۆنسەر</span>
+          </div>
+          <div class="hero-stat-glass">
+            <span class="hero-stat-value" data-hero-stat="2" data-count="24" data-suffix="/7">24/7</span>
+            <span class="hero-stat-label" data-i18n="heroStat4Label">پشتگیری ڕاستەوخۆ</span>
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a data-href-whatsapp data-wa-i18n="heroCtaWa" href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill btn-neon-pill--glow">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span data-i18n="heroCtaPrimary">داواکردنی خزمەتگوزاری / پەیوەندی</span>
+          </a>
+          <a href="#section-courses" class="btn-glass btn-glass--hero" data-scroll-to="section-courses">
+            <i data-lucide="graduation-cap" class="w-4 h-4 text-[#FF6B00]"></i>
+            <span data-i18n="heroCtaSecondary">بینینی کۆرس و بەرهەمەکان</span>
+          </a>
+        </div>
+        </div>
+      </section>
+
+      <div class="hero-ecosystem-wrap max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 my-10" id="hero-ecosystem-strip" aria-label="Orange Tech core capabilities">
+        <div class="hero-capability-grid">
+          <button type="button" class="hero-capability-card" data-capability-card data-scroll-to="section-services">
+            <span class="hero-capability-icon" aria-hidden="true"><i data-lucide="code-2" class="w-5 h-5"></i></span>
+            <span class="hero-capability-title" data-i18n="heroCap1Title">وێبسایت و ئەپ</span>
+            <span class="hero-capability-sub" data-i18n="heroCap1Sub">Web &amp; Mobile Apps</span>
+          </button>
+          <button type="button" class="hero-capability-card" data-capability-card data-scroll-to="section-services">
+            <span class="hero-capability-icon" aria-hidden="true"><i data-lucide="trending-up" class="w-5 h-5"></i></span>
+            <span class="hero-capability-title" data-i18n="heroCap2Title">سپۆنسەری مێتا و تیکتۆک</span>
+            <span class="hero-capability-sub" data-i18n="heroCap2Sub">Meta &amp; TikTok Ads</span>
+          </button>
+          <button type="button" class="hero-capability-card" data-capability-card data-scroll-to="section-services">
+            <span class="hero-capability-icon" aria-hidden="true"><i data-lucide="cpu" class="w-5 h-5"></i></span>
+            <span class="hero-capability-title" data-i18n="heroCap3Title">ژیری دەستکرد (AI)</span>
+            <span class="hero-capability-sub" data-i18n="heroCap3Sub">AI Automation</span>
+          </button>
+          <button type="button" class="hero-capability-card" data-capability-card data-scroll-to="section-services">
+            <span class="hero-capability-icon" aria-hidden="true"><i data-lucide="shield-check" class="w-5 h-5"></i></span>
+            <span class="hero-capability-title" data-i18n="heroCap4Title">پاراستنی هەژمار</span>
+            <span class="hero-capability-sub" data-i18n="heroCap4Sub">Account Security</span>
+          </button>
+          <button type="button" class="hero-capability-card" data-capability-card data-scroll-to="section-courses">
+            <span class="hero-capability-icon" aria-hidden="true"><i data-lucide="monitor-smartphone" class="w-5 h-5"></i></span>
+            <span class="hero-capability-title" data-i18n="heroCap5Title">سیستەمی کاشێر (POS)</span>
+            <span class="hero-capability-sub" data-i18n="heroCap5Sub">Smart POS Systems</span>
+          </button>
+          <button type="button" class="hero-capability-card" data-capability-card data-scroll-to="section-courses">
+            <span class="hero-capability-icon" aria-hidden="true"><i data-lucide="graduation-cap" class="w-5 h-5"></i></span>
+            <span class="hero-capability-title" data-i18n="heroCap6Title">کۆرسی پڕۆفیشناڵ</span>
+            <span class="hero-capability-sub" data-i18n="heroCap6Sub">Masterclasses</span>
+          </button>
         </div>
       </div>
-
-      <!-- Headline -->
-      <h1 class="hero-headline" data-i18n="heroName">
-        شازیار وشیار — Orange Tech
-      </h1>
-
-      <p class="hero-subheadline" data-i18n="badge">
-        گەشەپێدەری فول ستاک و پسپۆڕی بازاڕکردنی دیجیتاڵ
-      </p>
-
-      <!-- Trust Badges -->
-      <ul class="hero-trust-badges" aria-label="Key highlights">
-        <li>
-          <span class="trust-badge">
-            <i data-lucide="badge-check" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-            <span data-i18n="footerStat1">٤+ ساڵ ئەزموونی پرۆفێشناڵ</span>
-          </span>
-        </li>
-        <li>
-          <span class="trust-badge">
-            <i data-lucide="sparkles" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-            <span data-i18n="footerStat2">شارەزایی تەواو لە گشت بوارەکانی سۆشیاڵ میدیا</span>
-          </span>
-        </li>
-        <li>
-          <span class="trust-badge">
-            <i data-lucide="graduation-cap" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-            <span data-i18n="footerStat3">+٣٠٠ فێرخوازی پێگەیەنراو</span>
-          </span>
-        </li>
-      </ul>
-
-      <!-- Hero Action CTAs (Sleek Glowing Neon-Outline Pills) -->
-      <div class="hero-actions">
-        <a data-href-whatsapp href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill">
-          <i data-lucide="message-circle" class="w-4 h-4 text-orange-400"></i>
-          <span data-i18n="whatsapp">واتسئاپ</span>
-        </a>
-        <a data-href-telegram href="#" target="_blank" rel="noopener noreferrer" class="btn-glass">
-          <i data-lucide="send" class="w-4 h-4 text-orange-400"></i>
-          <span data-i18n="telegram">تێلێگرام</span>
-        </a>
-        <a data-href-tel href="#" class="btn-glass">
-          <i data-lucide="phone" class="w-4 h-4 text-slate-300"></i>
-          <span data-i18n="call">پەیوەندی</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- Navigation Filter Tabs -->
-    <nav class="tab-pills w-full max-w-2xl mx-auto" aria-label="Section filter">
-      <button type="button" class="tab-btn active" data-tab="all" data-i18n="tabAll">هەموو</button>
-      <button type="button" class="tab-btn" data-tab="services" data-i18n="tabServices">خزمەتگوزارییەکان</button>
-      <button type="button" class="tab-btn" data-tab="courses" data-i18n="tabCourses">کۆرسەکان</button>
-      <button type="button" class="tab-btn" data-tab="feedbacks" data-i18n="tabFeedbacks">ئەنجام و فیدباک</button>
-      <button type="button" class="tab-btn" data-tab="payments" data-i18n="tabPayments">پارەدان</button>
-    </nav>
 
     <!-- 2. Rebuilt Services Section (Single 3-Column Equal-Height Row, Floating 3D Icons, Glowing Bottom Light) -->
-    <section id="section-services" class="section-block reveal-on-scroll" data-section="services">
-      <div class="section-head">
+    <section id="section-services" class="section-block section-stage section-stage--dark section-stage--services" data-section="services">
+      <div class="section-head section-head--flush">
         <h2 class="section-title">
           <span class="section-title-bar"></span>
-          <span data-i18n="sectionServices">خزمەتگوزارییە پێشکەوتووەکان</span>
+          <span data-i18n="sectionServices">خزمەتگوزارییە پێشکەشکردووەکان</span>
         </h2>
         <p class="section-sub" data-i18n="sectionServicesSub">چارەسەری تەکنەلۆژی و بازاڕکردنی مۆدێرن بە دیزاینی پێشکەوتوو</p>
       </div>
 
-      <!-- Equal-Height 3-Column Desktop Grid -->
-      <div class="services-equal-grid">
+      <div class="services-section-stack">
+      <div class="services-trust-manifest" id="services-trust-manifest" aria-labelledby="services-trust-heading">
+        <div class="trust-manifest-editorial">
+          <p class="services-trust-badge" data-trust-reveal data-i18n="servicesTrustBadge">متمانە، وردبینی و کوالێتی • Orange Tech</p>
+          <h3 id="services-trust-heading" class="services-trust-headline services-trust-headline--rich" data-trust-reveal>
+            <span class="trust-t-white" data-i18n="servicesTrustH1a">متمانەی </span>
+            <span class="trust-t-orange" data-i18n="servicesTrustH1b">کڕیارەکانمان</span>
+            <span class="trust-t-white" data-i18n="servicesTrustH1c"> گەورەترین سەرمایە و نهێنیی </span>
+            <span class="trust-t-amber" data-i18n="servicesTrustH1d">سەرکەوتنی ئێمەیە</span>
+          </h3>
+          <p class="services-trust-para" data-trust-reveal>
+            <span data-i18n="servicesTrustP1a">لە ئۆرەنج تێک، ئێمە تەنها خزمەتگوزارییەک پێشکەش ناکەین، بەڵکو هاوبەشێکی ڕاستەقینەی گەشەکردنی کارەکەتین. هەموو پڕۆژەیەکی وێبسایت، ئەپلیکەیشن و کەمپەینی سپۆنسەر بە ئەوپەڕی </span>
+            <span class="trust-t-orange" data-i18n="servicesTrustP1b">متمانە، شەفافیەت و بەرپرسیارێتییەوە</span>
+            <span data-i18n="servicesTrustP1c"> جێبەجێ دەکەین.</span>
+          </p>
+          <p class="services-trust-para" data-trust-reveal>
+            <span data-i18n="servicesTrustP2a">هەر کڕیارێک بۆ ئێمە بایەخێکی تایبەتی هەیە؛ پێش دەستپێکردن بە وردی گوێ لە ئامانجەکانت دەگرین، باشترین ستراتیژت بۆ دادەنێین، و دوای تەواوبوونی کارەکەش </span>
+            <span class="trust-t-amber" data-i18n="servicesTrustP2b">بەردەوام لەگەڵت دەبین</span>
+            <span data-i18n="servicesTrustP2c"> تا دڵنیا دەبینەوە لە بەدەستهێنانی بەرزترین ئەنجام و قازانج.</span>
+          </p>
+        </div>
+        <div class="trust-stats-row" data-trust-reveal aria-label="Agency metrics">
+          <div class="trust-stat-badge trust-stat-badge--orange">
+            <span class="trust-stat-value" data-i18n="servicesTrustMetric1Value">٥+ ساڵ</span>
+            <span class="trust-stat-label" data-i18n="servicesTrustMetric1Label">ئەزموونی کرداری</span>
+          </div>
+          <div class="trust-stat-badge trust-stat-badge--orange">
+            <span class="trust-stat-value" data-i18n="servicesTrustMetric2Value">٩٩٪</span>
+            <span class="trust-stat-label" data-i18n="servicesTrustMetric2Label">ڕەزامەندیی کڕیاران</span>
+          </div>
+          <div class="trust-stat-badge trust-stat-badge--orange">
+            <span class="trust-stat-value" data-i18n="servicesTrustMetric3Value">٢٤/٧</span>
+            <span class="trust-stat-label" data-i18n="servicesTrustMetric3Label">وەڵامدانەوە و پشتگیری</span>
+          </div>
+        </div>
+        <div class="trust-split">
+          <div class="trust-workflow-col" aria-label="Agency workflow">
+            <p class="trust-col-heading" data-trust-reveal data-i18n="servicesTrustWorkflowTitle">چۆنیەتی کارکردنمان لەگەڵ تۆ:</p>
+            <ol class="trust-workflow-steps">
+              <li class="trust-workflow-step" data-trust-reveal>
+                <span class="trust-step-num" data-i18n="servicesTrustStep1Num">٠١</span>
+                <div class="trust-step-copy">
+                  <p class="trust-step-title" data-i18n="servicesTrustStep1Title">ڕاوێژ و تێگەیشتن</p>
+                  <p class="trust-step-desc" data-i18n="servicesTrustStep1Desc">شیکردنەوەی وردی ئامانج و پێداویستییەکانی بزنسەکەت</p>
+                </div>
+              </li>
+              <li class="trust-workflow-step" data-trust-reveal>
+                <span class="trust-step-num" data-i18n="servicesTrustStep2Num">٠٢</span>
+                <div class="trust-step-copy">
+                  <p class="trust-step-title" data-i18n="servicesTrustStep2Title">ستراتیژ و دیزاین</p>
+                  <p class="trust-step-desc" data-i18n="servicesTrustStep2Desc">داڕشتنی پلانی تەکنیکی یان کەمپەینی سپۆنسەری ئامانجدار</p>
+                </div>
+              </li>
+              <li class="trust-workflow-step" data-trust-reveal>
+                <span class="trust-step-num" data-i18n="servicesTrustStep3Num">٠٣</span>
+                <div class="trust-step-copy">
+                  <p class="trust-step-title" data-i18n="servicesTrustStep3Title">جێبەجێکردنی پڕۆفیشناڵ</p>
+                  <p class="trust-step-desc" data-i18n="servicesTrustStep3Desc">بنیاتنانی سیستم یان بەڕێوەبردنی ڕیکلام بە بەرزترین کوالێتی</p>
+                </div>
+              </li>
+              <li class="trust-workflow-step" data-trust-reveal>
+                <span class="trust-step-num" data-i18n="servicesTrustStep4Num">٠٤</span>
+                <div class="trust-step-copy">
+                  <p class="trust-step-title" data-i18n="servicesTrustStep4Title">چاودێری و گەشەپێدان</p>
+                  <p class="trust-step-desc" data-i18n="servicesTrustStep4Desc">بەدواداچوونی بەردەوام تا گەیشتن بە بەرزترین قازانج</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="trust-guarantees-col" aria-label="Guarantees">
+            <p class="trust-col-heading" data-trust-reveal data-i18n="servicesTrustGuaranteesHeading">بنەما و گەرەنتییەکانمان:</p>
+            <div class="services-trust-guarantees">
+              <article class="services-guarantee-card" data-trust-reveal>
+                <span class="trust-guarantee-icon-badge" aria-hidden="true"><i data-lucide="shield-check" class="w-5 h-5"></i></span>
+                <div class="services-guarantee-copy">
+                  <h4 class="services-guarantee-title" data-i18n="servicesGuarantee1Title">متمانە و دڵنیایی ١٠٠٪</h4>
+                  <p class="services-guarantee-desc" data-i18n="servicesGuarantee1Desc">پاراستنی تەواوی زانیاری، داتا و نهێنیی کارەکانت بە بەرزترین ئاست.</p>
+                </div>
+              </article>
+              <article class="services-guarantee-card" data-trust-reveal>
+                <span class="trust-guarantee-icon-badge" aria-hidden="true"><i data-lucide="user-round" class="w-5 h-5"></i></span>
+                <div class="services-guarantee-copy">
+                  <h4 class="services-guarantee-title" data-i18n="servicesGuarantee2Title">گرنگیدانی تایبەت بە کڕیار</h4>
+                  <p class="services-guarantee-desc" data-i18n="servicesGuarantee2Desc">ڕاوێژ و پلانی تایبەت بەپێی پێداویستی و ئامانجی بزنسەکەت.</p>
+                </div>
+              </article>
+              <article class="services-guarantee-card" data-trust-reveal>
+                <span class="trust-guarantee-icon-badge" aria-hidden="true"><i data-lucide="zap" class="w-5 h-5"></i></span>
+                <div class="services-guarantee-copy">
+                  <h4 class="services-guarantee-title" data-i18n="servicesGuarantee3Title">کوالێتی و خێرایی ستاندارد</h4>
+                  <p class="services-guarantee-desc" data-i18n="servicesGuarantee3Desc">جێبەجێکردن بە نوێترین تەکنەلۆژیای جیهانی و وردبینیی تەواو.</p>
+                </div>
+              </article>
+              <article class="services-guarantee-card" data-trust-reveal>
+                <span class="trust-guarantee-icon-badge" aria-hidden="true"><i data-lucide="headphones" class="w-5 h-5"></i></span>
+                <div class="services-guarantee-copy">
+                  <h4 class="services-guarantee-title" data-i18n="servicesGuarantee4Title">پشتگیریی بەردەوام دوای کار</h4>
+                  <p class="services-guarantee-desc" data-i18n="servicesGuarantee4Desc">هەمیشە لەگەڵتین بۆ هاوکاری، چاودێری و پەرەپێدانی زیاتر.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="services-cards-showcase" id="services-cards-showcase">
+      <div class="services-equal-grid services-cards-grid">
         <!-- Service Card 1: Web & App Engineering -->
-        <article class="service-tech-card group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
+        <article class="service-tech-card service-spotlight-card service-tech-card--compact group" data-service-index="0">
+          <div class="service-card-body">
+            <div class="flex items-center justify-between mb-3">
               <span class="floating-3d-icon">
                 <i data-lucide="layers" class="w-7 h-7"></i>
               </span>
@@ -202,11 +449,11 @@
               دروستکردنی وێبسایت و ئەپڵیکەیشن بە بەرزترین ئاست
             </h3>
 
-            <p class="text-sm text-slate-300 leading-relaxed mb-6" data-i18n="service1Desc">
+            <p class="text-sm text-slate-300 leading-relaxed mb-3" data-i18n="service1Desc">
               دیزاینی تایبەت، خێرایی بێوێنە و بەستنەوەی سیستمی داتابەیسی پێشکەوتوو بە نوێترین تەکنەلۆژیا.
             </p>
 
-            <div class="flex flex-wrap gap-1.5 mb-6">
+            <div class="flex flex-wrap gap-1.5 mb-2">
               <span class="tech-pill">Next.js 14</span>
               <span class="tech-pill">React</span>
               <span class="tech-pill">TypeScript</span>
@@ -216,27 +463,21 @@
             </div>
           </div>
 
-          <div>
-            <div class="pt-4 border-t border-white/[0.08] mb-4">
-              <span class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-400">
-                <i data-lucide="zap" class="w-3.5 h-3.5"></i>
-                <span>خێرایی ژێر 100ms &amp; ئەنجامدانی پرۆفێشناڵ</span>
-              </span>
-            </div>
-
-            <a data-href-whatsapp data-wa-i18n="waService1" href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill w-full">
-              <i data-lucide="message-circle" class="w-4 h-4 text-orange-400"></i>
+          <div class="service-card-footer">
+            <span class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-400">
+              <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+              <span>خێرایی ژێر 100ms &amp; ئەنجامدانی پرۆفێشناڵ</span>
+            </span>
+            <button type="button" class="btn-service-cta-primary btn-open-service-modal card-action-btn" data-service-index="0" data-wa-i18n="waService1">
               <span data-i18n="serviceCta">داواکردنی خزمەتگوزاری</span>
-              <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-orange-400 rtl:block ltr:hidden"></i>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-orange-400 ltr:block rtl:hidden"></i>
-            </a>
+            </button>
           </div>
         </article>
 
         <!-- Service Card 2: Performance Ads & Targeted Campaigns -->
-        <article class="service-tech-card group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
+        <article class="service-tech-card service-spotlight-card service-tech-card--compact group" data-service-index="1">
+          <div class="service-card-body">
+            <div class="flex items-center justify-between mb-3">
               <span class="floating-3d-icon">
                 <i data-lucide="trending-up" class="w-7 h-7"></i>
               </span>
@@ -250,11 +491,11 @@
               سپۆنسەرکردنی پرۆفێشناڵ و بەڕێوەبردنی کەمپەین
             </h3>
 
-            <p class="text-sm text-slate-300 leading-relaxed mb-6" data-i18n="service2Desc">
+            <p class="text-sm text-slate-300 leading-relaxed mb-3" data-i18n="service2Desc">
               تارگێتکردنی وردی کڕیار لەسەر مێتا، تیکتۆک، و سناپچات بۆ بەدەستهێنانی بەرزترین قازانج و فرۆش.
             </p>
 
-            <div class="flex flex-wrap gap-1.5 mb-6">
+            <div class="flex flex-wrap gap-1.5 mb-2">
               <span class="tech-pill">Meta Ads</span>
               <span class="tech-pill">TikTok Ads</span>
               <span class="tech-pill">Snapchat</span>
@@ -263,27 +504,21 @@
             </div>
           </div>
 
-          <div>
-            <div class="pt-4 border-t border-white/[0.08] mb-4">
-              <span class="inline-flex items-center gap-2 text-xs font-semibold text-orange-400">
-                <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
-                <span>زۆرترین کڕیار بە کەمترین تێچووی نامە</span>
-              </span>
-            </div>
-
-            <a data-href-whatsapp data-wa-i18n="waService2" href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill w-full">
-              <i data-lucide="message-circle" class="w-4 h-4 text-orange-400"></i>
+          <div class="service-card-footer">
+            <span class="inline-flex items-center gap-2 text-xs font-semibold text-orange-400">
+              <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+              <span>زۆرترین کڕیار بە کەمترین تێچووی نامە</span>
+            </span>
+            <button type="button" class="btn-service-cta-primary btn-open-service-modal card-action-btn" data-service-index="1" data-wa-i18n="waService2">
               <span data-i18n="serviceCta">داواکردنی خزمەتگوزاری</span>
-              <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-orange-400 rtl:block ltr:hidden"></i>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-orange-400 ltr:block rtl:hidden"></i>
-            </a>
+            </button>
           </div>
         </article>
 
         <!-- Service Card 3: Social Security & Page Protection -->
-        <article class="service-tech-card group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
+        <article class="service-tech-card service-spotlight-card service-tech-card--compact group" data-service-index="2">
+          <div class="service-card-body">
+            <div class="flex items-center justify-between mb-3">
               <span class="floating-3d-icon">
                 <i data-lucide="shield-check" class="w-7 h-7"></i>
               </span>
@@ -297,11 +532,11 @@
               چارەسەرکردن و پاراستنی تەواوی سۆشیاڵ میدیا
             </h3>
 
-            <p class="text-sm text-slate-300 leading-relaxed mb-6" data-i18n="service3Desc">
+            <p class="text-sm text-slate-300 leading-relaxed mb-3" data-i18n="service3Desc">
               سکیوریتی بەهێز، چارەسەری کێشە تەکنیکییەکان و گەشەپێدانی فەرمیی پەیج و ئەکاونتەکان.
             </p>
 
-            <div class="flex flex-wrap gap-1.5 mb-6">
+            <div class="flex flex-wrap gap-1.5 mb-2">
               <span class="tech-pill">Account Recovery</span>
               <span class="tech-pill">2FA Security</span>
               <span class="tech-pill">Blue Tick Verification</span>
@@ -309,27 +544,23 @@
             </div>
           </div>
 
-          <div>
-            <div class="pt-4 border-t border-white/[0.08] mb-4">
-              <span class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-400">
-                <i data-lucide="lock" class="w-3.5 h-3.5"></i>
-                <span>پاراستنی سکیوریتی و چارەسەری کێشەکان</span>
-              </span>
-            </div>
-
-            <a data-href-whatsapp data-wa-i18n="waService3" href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill w-full">
-              <i data-lucide="message-circle" class="w-4 h-4 text-orange-400"></i>
+          <div class="service-card-footer">
+            <span class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-400">
+              <i data-lucide="lock" class="w-3.5 h-3.5"></i>
+              <span>پاراستنی سکیوریتی و چارەسەری کێشەکان</span>
+            </span>
+            <button type="button" class="btn-service-cta-primary btn-open-service-modal card-action-btn" data-service-index="2" data-wa-i18n="waService3">
               <span data-i18n="serviceCta">داواکردنی خزمەتگوزاری</span>
-              <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-orange-400 rtl:block ltr:hidden"></i>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-orange-400 ltr:block rtl:hidden"></i>
-            </a>
+            </button>
           </div>
         </article>
+      </div>
+      </div>
       </div>
     </section>
 
     <!-- Course Cards: Modern Tech Cards with Glowing Badges -->
-    <section id="section-courses" class="section-block reveal-on-scroll" data-section="courses">
+    <section id="section-courses" class="section-block section-stage section-stage--dark" data-section="courses">
       <div class="section-head">
         <h2 class="section-title">
           <span class="section-title-bar"></span>
@@ -338,18 +569,19 @@
         <p class="section-sub" data-i18n="sectionCoursesSub">فێربوونی پراکتیکی بۆ ئاستی نێودەوڵەتی بە نوێترین ستاندارد</p>
       </div>
 
-      <div class="courses-equal-grid">
+      <div class="courses-equal-grid courses-bento-grid">
         <!-- Course 1: Full Stack AI -->
-        <article class="course-tech-card group">
+        <article class="course-tech-card course-bento-a group" data-course-index="0">
           <div class="course-banner">
             <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="Full Stack AI" width="900" height="420" loading="lazy" />
             <div class="course-banner-overlay"></div>
-            <span class="absolute top-4 start-4 w-10 h-10 rounded-xl bg-slate-900/80 border border-white/10 flex items-center justify-center text-orange-400 backdrop-blur-md shadow-lg">
+            <span class="course-price-pill"><span class="course-price-amount">150,000</span> <span class="course-price-currency">IQD</span></span>
+            <span class="absolute top-4 start-4 w-10 h-10 rounded-xl bg-slate-900/80 border border-white/10 flex items-center justify-center text-orange-400 backdrop-blur-md shadow-lg z-[3]">
               <i data-lucide="cpu" class="w-5 h-5"></i>
             </span>
             <span class="absolute top-4 end-4 badge-status-glow">
               <span class="badge-dot-amber"></span>
-              <span data-i18n="course1Badge">تۆمارکردن کراوەیە • +١٥٠ فێرخواز</span>
+              <span data-i18n="course1Badge">بەردەستە بۆ بەشداریکردن • +٢٠٠ فێرخواز</span>
             </span>
           </div>
 
@@ -369,19 +601,20 @@
               </p>
             </div>
 
-            <a data-href-whatsapp data-wa-i18n="waCourse1" href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill w-full">
+            <button type="button" class="btn-neon-pill w-full btn-enroll-course card-action-btn" data-course-index="0" data-wa-i18n="waCourse1">
               <i data-lucide="play-circle" class="w-4 h-4 text-orange-400"></i>
               <span data-i18n="courseEnroll">بەشداریکردن لە کۆرس</span>
-            </a>
+            </button>
           </div>
         </article>
 
         <!-- Course 2: Advanced Sponsoring -->
-        <article class="course-tech-card group">
+        <article class="course-tech-card course-bento-b group" data-course-index="1">
           <div class="course-banner">
             <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Advanced Ads" width="900" height="420" loading="lazy" />
             <div class="course-banner-overlay"></div>
-            <span class="absolute top-4 start-4 w-10 h-10 rounded-xl bg-slate-900/80 border border-white/10 flex items-center justify-center text-orange-400 backdrop-blur-md shadow-lg">
+            <span class="course-price-pill"><span class="course-price-amount">100,000</span> <span class="course-price-currency">IQD</span></span>
+            <span class="absolute top-4 start-4 w-10 h-10 rounded-xl bg-slate-900/80 border border-white/10 flex items-center justify-center text-orange-400 backdrop-blur-md shadow-lg z-[3]">
               <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
             </span>
             <span class="absolute top-4 end-4 badge-status-glow">
@@ -399,26 +632,27 @@
               </div>
 
               <h3 class="text-lg font-bold text-white mb-2 leading-snug" data-i18n="course2Title">
-                کۆرسی ئەدڤانسی سپۆنسەرکردن
+                کۆرسی سپۆنسەری سۆشیاڵ میدیاکان
               </h3>
               <p class="text-sm text-slate-300 leading-relaxed mb-5" data-i18n="course2Desc">
-                شارەزابوونی تەواوی نهێنییەکانی ڕێکلامی بەهێز بۆ هەموو پلاتفۆرمەکان بە سیستەمی CBO
+                شارەزابوونی تەواوی نهێنییەکانی سپۆنسەری بەهێز بۆ هەموو پلاتفۆرمەکان بە سیستەمی CBO
               </p>
             </div>
 
-            <a data-href-whatsapp data-wa-i18n="waCourse2" href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill w-full">
+            <button type="button" class="btn-neon-pill w-full btn-enroll-course card-action-btn" data-course-index="1" data-wa-i18n="waCourse2">
               <i data-lucide="play-circle" class="w-4 h-4 text-orange-400"></i>
               <span data-i18n="courseEnroll">بەشداریکردن لە کۆرس</span>
-            </a>
+            </button>
           </div>
         </article>
 
         <!-- Course 3: Social Cost Saving -->
-        <article class="course-tech-card group">
+        <article class="course-tech-card course-bento-c group" data-course-index="2">
           <div class="course-banner">
             <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=900&q=80" alt="Cost Saving" width="900" height="420" loading="lazy" />
             <div class="course-banner-overlay"></div>
-            <span class="absolute top-4 start-4 w-10 h-10 rounded-xl bg-slate-900/80 border border-white/10 flex items-center justify-center text-orange-400 backdrop-blur-md shadow-lg">
+            <span class="course-price-pill"><span class="course-price-amount">30,000</span> <span class="course-price-currency">IQD</span></span>
+            <span class="absolute top-4 start-4 w-10 h-10 rounded-xl bg-slate-900/80 border border-white/10 flex items-center justify-center text-orange-400 backdrop-blur-md shadow-lg z-[3]">
               <i data-lucide="badge-percent" class="w-5 h-5"></i>
             </span>
             <span class="absolute top-4 end-4 badge-status-glow">
@@ -436,338 +670,187 @@
               </div>
 
               <h3 class="text-lg font-bold text-white mb-2 leading-snug" data-i18n="course3Title">
-                کۆرسی هەرزانکردنی فەرمیی سۆشیاڵ میدیا
+                کۆرسی هەرزانکردنی ئۆفەرەکانی سۆشیاڵ میدیا
               </h3>
               <p class="text-sm text-slate-300 leading-relaxed mb-5" data-i18n="course3Desc">
                 ڕێگە یاسایی و فەرمییەکان بۆ دەستکەوتنی باشترین ئۆفەر و کرێدیت
               </p>
             </div>
 
-            <a data-href-whatsapp data-wa-i18n="waCourse3" href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="btn-neon-pill w-full">
+            <button type="button" class="btn-neon-pill w-full btn-enroll-course card-action-btn" data-course-index="2" data-wa-i18n="waCourse3">
               <i data-lucide="play-circle" class="w-4 h-4 text-orange-400"></i>
               <span data-i18n="courseEnroll">بەشداریکردن لە کۆرس</span>
-            </a>
+            </button>
           </div>
         </article>
       </div>
     </section>
 
     <!-- 3. Fixed Campaign Results: Real Uncropped 1:1 Screenshots (No fake bottom numbers) -->
-    <section id="section-feedbacks" class="section-block reveal-on-scroll" data-section="feedbacks">
-      <div class="section-head">
+    <section id="section-feedbacks" class="section-block section-stage section-stage--dark feedback-dual-showcase" data-section="feedbacks">
+      <div class="feedback-horizon-globe" aria-hidden="true"></div>
+      <div class="section-head feedback-section-head">
         <h2 class="section-title">
           <span class="section-title-bar"></span>
           <span data-i18n="sectionFeedbacks">ئەنجامی کەمپەینەکانی سپۆنسەر</span>
         </h2>
-        <p class="section-sub" data-i18n="sectionFeedbacksSub">بەڵگە و ئەنجامی سەلمێنراوی سەدان کەمپەینی ڕاستەقینە بۆ کڕیاران</p>
+        <p class="section-sub" data-i18n="sectionFeedbacksSub">بەڵگەی ڕاستەقینەی سەرکەوتنی کەمپەینەکانمان لە Instagram و Facebook</p>
       </div>
 
-      <!-- Real Analytics Horizontal Slider -->
-      <div class="carousel-wrapper">
-        <div class="carousel-controls">
-          <span class="text-xs sm:text-sm font-semibold text-slate-400" data-i18n="galleryHint">
-            بۆ بینینی قەبارەی تەواو کلیک لەسەر کارتەکان بکە
-          </span>
-          <div class="flex items-center gap-2">
-            <button type="button" id="carousel-prev" class="carousel-btn" aria-label="Previous slide">
-              <i data-lucide="chevron-right" class="w-5 h-5 rtl:hidden"></i>
-              <i data-lucide="chevron-left" class="w-5 h-5 ltr:hidden"></i>
-            </button>
-            <button type="button" id="carousel-next" class="carousel-btn" aria-label="Next slide">
-              <i data-lucide="chevron-left" class="w-5 h-5 rtl:hidden"></i>
-              <i data-lucide="chevron-right" class="w-5 h-5 ltr:hidden"></i>
-            </button>
-          </div>
+      <div id="feedback-parallax-stage" class="feedback-showcase-shell">
+        <div class="feedback-desktop-wrap">
+          <div id="feedback-track-desktop" class="feedback-glide-track" aria-label="Campaign results glide row"></div>
         </div>
-
-        <div id="feedback-carousel" class="carousel-container">
-          <div id="feedback-track" class="flex gap-5 w-max">
-            <!-- Proof Card 0 (Square 1024x1024, Uncropped, Exact Real Metrics in image) -->
-            <div class="feedback-card-clean group" data-feedback-index="0" data-i18n-caption="galleryIntro" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #١</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-7.jpg" alt="Campaign Proof 1" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-7.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 1 -->
-            <div class="feedback-card-clean group" data-feedback-index="1" data-i18n-caption="gallery1" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٢</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-1.jpg" alt="Campaign Proof 2" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-1.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 2 -->
-            <div class="feedback-card-clean group" data-feedback-index="2" data-i18n-caption="gallery2" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٣</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-2.jpg" alt="Campaign Proof 3" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-2.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 3 -->
-            <div class="feedback-card-clean group" data-feedback-index="3" data-i18n-caption="gallery3" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٤</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-3.jpg" alt="Campaign Proof 4" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-3.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 4 -->
-            <div class="feedback-card-clean group" data-feedback-index="4" data-i18n-caption="gallery4" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٥</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-4.jpg" alt="Campaign Proof 5" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-4.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 5 -->
-            <div class="feedback-card-clean group" data-feedback-index="5" data-i18n-caption="gallery5" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٦</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-5.jpg" alt="Campaign Proof 6" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-5.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 6 -->
-            <div class="feedback-card-clean group" data-feedback-index="6" data-i18n-caption="gallery6" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٧</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-6.jpg" alt="Campaign Proof 7" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-6.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 7 -->
-            <div class="feedback-card-clean group" data-feedback-index="7" data-i18n-caption="gallery7" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٨</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-intro.jpg" alt="Campaign Proof 8" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-intro.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 8 -->
-            <div class="feedback-card-clean group" data-feedback-index="8" data-i18n-caption="gallery8" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #٩</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-8.jpg" alt="Campaign Proof 9" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-8.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-
-            <!-- Proof Card 9 -->
-            <div class="feedback-card-clean group" data-feedback-index="9" data-i18n-caption="gallery9" role="button" tabindex="0">
-              <div class="proof-card-header">
-                <span class="proof-platform-chip">
-                  <span class="proof-platform-dot"></span>
-                  <span>ئەنجامی سپۆنسەری سەرکەوتوو #١٠</span>
-                </span>
-                <span class="text-[11px] font-mono text-orange-400 flex items-center gap-1">
-                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span>سەلمێنراو</span>
-                </span>
-              </div>
-              <div class="feedback-clean-frame">
-                <img src="assets/feedback/feedback-9.jpg" alt="Campaign Proof 10" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-9.jpg" />
-                <div class="feedback-overlay">
-                  <span class="feedback-zoom"><i data-lucide="maximize-2" class="w-5 h-5"></i></span>
-                </div>
-              </div>
-              <div class="proof-card-footer">
-                <span class="text-xs text-slate-400">کلیک بکە بۆ گەورەکردن</span>
-                <span class="text-xs font-semibold text-orange-400 flex items-center gap-1">
-                  <span>بینینی وردەکاری</span>
-                  <i data-lucide="arrow-left" class="w-3.5 h-3.5 rtl:block ltr:hidden"></i>
-                </span>
-              </div>
-            </div>
-          </div>
+        <div id="feedback-mobile-scroller" class="feedback-mobile-scroller" tabindex="0" aria-label="Campaign results swipe row">
+          <div id="feedback-track-mobile" class="feedback-mobile-track"></div>
         </div>
+        <div id="feedback-mobile-chrome" class="feedback-mobile-chrome">
+          <button type="button" id="feedback-snap-prev" class="feedback-snap-btn" aria-label="Previous campaign">
+            <i data-lucide="chevron-left" class="w-5 h-5 rtl:block ltr:hidden"></i>
+            <i data-lucide="chevron-right" class="w-5 h-5 ltr:block rtl:hidden"></i>
+          </button>
+          <div id="feedback-snap-dots" class="feedback-snap-dots" aria-hidden="true"></div>
+          <button type="button" id="feedback-snap-next" class="feedback-snap-btn" aria-label="Next campaign">
+            <i data-lucide="chevron-right" class="w-5 h-5 ltr:block rtl:hidden"></i>
+            <i data-lucide="chevron-left" class="w-5 h-5 rtl:block ltr:hidden"></i>
+          </button>
+        </div>
+        <div id="feedback-track" class="feedback-migrate-source" aria-hidden="true">
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="0" data-i18n-caption="galleryIntro" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-7.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-7.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="galleryIntro">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
 
-        <!-- Carousel Pagination Dots -->
-        <div id="carousel-dots" class="carousel-dots"></div>
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="1" data-i18n-caption="gallery1" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-1.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-1.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery1">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="2" data-i18n-caption="gallery2" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-2.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-2.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery2">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="3" data-i18n-caption="gallery3" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-3.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-3.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery3">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="4" data-i18n-caption="gallery4" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-4.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-4.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery4">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="5" data-i18n-caption="gallery5" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-5.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-5.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery5">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="6" data-i18n-caption="gallery6" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-6.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-6.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery6">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="7" data-i18n-caption="gallery7" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-intro.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-intro.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery7">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="8" data-i18n-caption="gallery8" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-8.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-8.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery8">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+
+            <div class="feedback-card-clean feedback-stage-card group" data-feedback-index="9" data-i18n-caption="gallery9" role="button" tabindex="0">
+              <div class="proof-card-visual">
+                <img src="assets/feedback/feedback-9.jpg" alt="" loading="lazy" decoding="async" data-full-src="assets/feedback/feedback-9.jpg" />
+                <span class="proof-zoom-badge"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i><span data-i18n="galleryZoom">گەورەکردن</span></span>
+                <span class="proof-verified-badge"><i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span data-i18n="proofVerified">ئەنجامی سەلمێنراو</span></span>
+              </div>
+              <div class="proof-card-footer-minimal">
+                <span class="proof-meta-pill" data-i18n="proofMetaTag">Instagram & Facebook</span>
+                <p class="proof-card-title feedback-caption" data-i18n="gallery9">ئەنجامی سپۆنسەر</p>
+              </div>
+            </div>
+        </div>
       </div>
     </section>
 
     <!-- Social Channels Bento Grid -->
-    <section id="section-social" class="section-block reveal-on-scroll" data-section="social">
+    <section id="section-social" class="section-block" data-section="social">
       <div class="section-head text-center max-w-2xl mx-auto">
-        <h2 class="section-title justify-center" data-i18n="sectionSocial">تۆڕە کۆمەڵایەتییەکان</h2>
+        <h2 class="section-title justify-center">
+          <span class="section-title-bar"></span>
+          <span data-i18n="sectionSocial">تۆڕە کۆمەڵایەتییەکان</span>
+        </h2>
         <p class="section-sub" data-i18n="sectionSocialSub">لە گشت پلاتفۆڕمەکان پەیوەندیمان پێوە بکەن بۆ نوێترین خزمەتگوزاری و ئۆفەرەکان</p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto my-6">
-        <a href="https://www.tiktok.com/@orange_tech0?_r=1&_t=ZS-9AAar1vUoEf" data-social="tiktok" target="_blank" rel="noopener noreferrer" class="social-card group">
+      <div class="social-hub-grid" id="social-hub-grid">
+        <a href="https://www.tiktok.com/@orange_tech0?_r=1&_t=ZS-9AAar1vUoEf" data-social="tiktok" target="_blank" rel="noopener noreferrer" class="social-card social-hub-card group">
           <span class="w-14 h-14 mx-auto mb-3 rounded-2xl overflow-hidden shadow-lg p-1 bg-black/50 flex items-center justify-center ring-1 ring-white/10 group-hover:ring-orange-500/50 transition-all">
             <img src="assets/social/icon-tiktok.jpg" alt="TikTok" class="object-cover w-full h-full rounded-xl" width="56" height="56" loading="lazy" decoding="async" />
           </span>
@@ -775,7 +858,7 @@
           <span class="social-card-handle" dir="ltr" data-i18n="socialTiktokHandle">@orange_tech0</span>
         </a>
 
-        <a href="https://www.snapchat.com/add/orangetech0?share_id=A3DRneH3YPQ&locale=en-US" data-social="snapchat" target="_blank" rel="noopener noreferrer" class="social-card group">
+        <a href="https://www.snapchat.com/add/orangetech0?share_id=A3DRneH3YPQ&locale=en-US" data-social="snapchat" target="_blank" rel="noopener noreferrer" class="social-card social-hub-card group">
           <span class="w-14 h-14 mx-auto mb-3 rounded-2xl overflow-hidden shadow-lg p-1 bg-yellow-400/10 flex items-center justify-center ring-1 ring-white/10 group-hover:ring-orange-500/50 transition-all">
             <img src="assets/social/icon-snapchat.jpg" alt="Snapchat" class="object-cover w-full h-full rounded-xl" width="56" height="56" loading="lazy" decoding="async" />
           </span>
@@ -783,7 +866,7 @@
           <span class="social-card-handle" dir="ltr" data-i18n="socialSnapHandle">orangetech0</span>
         </a>
 
-        <a href="https://www.facebook.com/share/1KL7hMsHMj/" data-social="facebook-page" target="_blank" rel="noopener noreferrer" class="social-card group">
+        <a href="https://www.facebook.com/share/1KL7hMsHMj/" data-social="facebook-page" target="_blank" rel="noopener noreferrer" class="social-card social-hub-card group">
           <span class="w-14 h-14 mx-auto mb-3 rounded-2xl overflow-hidden shadow-lg p-1 bg-blue-500/10 flex items-center justify-center ring-1 ring-white/10 group-hover:ring-orange-500/50 transition-all">
             <img src="assets/social/icon-facebook.jpg" alt="Facebook Page" class="object-cover w-full h-full rounded-xl" width="56" height="56" loading="lazy" decoding="async" />
           </span>
@@ -791,7 +874,7 @@
           <span class="social-card-badge" data-i18n="socialFbPageBadge">Orange Tech (پەیجی فەرمی)</span>
         </a>
 
-        <a href="https://www.facebook.com/share/19oHe4YPwC/" data-social="facebook-profile" target="_blank" rel="noopener noreferrer" class="social-card group">
+        <a href="https://www.facebook.com/share/19oHe4YPwC/" data-social="facebook-profile" target="_blank" rel="noopener noreferrer" class="social-card social-hub-card group">
           <span class="w-14 h-14 mx-auto mb-3 rounded-2xl overflow-hidden shadow-lg p-1 bg-blue-600/10 flex items-center justify-center ring-1 ring-white/10 group-hover:ring-orange-500/50 transition-all">
             <img src="assets/social/icon-facebook.jpg" alt="Personal Facebook" class="object-cover w-full h-full rounded-xl" width="56" height="56" loading="lazy" decoding="async" />
           </span>
@@ -802,186 +885,249 @@
     </section>
 
     <!-- Compact Payment & QR Codes Section -->
-    <section id="section-payments" class="section-block max-w-xl mx-auto reveal-on-scroll" data-section="payments">
-      <div class="section-head text-center">
+    <section id="section-payments" class="section-block section-stage section-stage--dark max-w-6xl mx-auto" data-section="payments">
+      <div class="section-head text-center section-head--flush">
         <h2 class="section-title justify-center">
           <span class="section-title-bar"></span>
           <span data-i18n="sectionPayments">ڕێگاکانی پارەدان و حەواڵە</span>
         </h2>
+        <p class="section-sub" data-i18n="sectionPaymentsSub">بەشداریکردن لە ڕێگەی FIB، واتسئاپ و تێلێگرام — پەیوەندی ڕاستەوخۆ</p>
       </div>
 
-      <!-- Upfront Payment Alert Notice -->
-      <div class="payment-alert" role="alert">
-        <p data-i18n="paymentAlert">⚠️ تکایە پێشەکی پارە وەردەگیرێت بۆ زۆربەی کارەکان، بۆیە وێنەی وەسڵەکەت لەگەڵ داواکارییەکەت بنێرە.</p>
-      </div>
-
-      <!-- Segmented Payment Tabs Switcher -->
-      <div class="payment-tabs-switcher">
-        <button type="button" class="payment-subtab-btn active" data-payment-target="fib" data-i18n="payTabFib">FIB Bank</button>
-        <button type="button" class="payment-subtab-btn" data-payment-target="fastpay" data-i18n="payTabFastpay">FastPay</button>
-        <button type="button" class="payment-subtab-btn" data-payment-target="qi" data-i18n="payTabQi">Qi Card</button>
-      </div>
-
-      <!-- Card Container -->
-      <div class="service-tech-card p-6 sm:p-8">
-        <!-- Panel 1: FIB -->
-        <div class="payment-panel active" data-payment-panel="fib">
-          <img src="assets/fib.png" alt="FIB Bank" class="w-16 h-16 object-contain mb-2" width="64" height="64" />
-          <h3 class="font-bold text-base text-white mb-1" data-i18n="paymentFib">بانکی یەکەمی عێراق (FIB)</h3>
-          
-          <div class="qr-frame">
-            <div class="qr-bracket qr-bracket--tl"></div>
-            <div class="qr-bracket qr-bracket--tr"></div>
-            <div class="qr-bracket qr-bracket--bl"></div>
-            <div class="qr-bracket qr-bracket--br"></div>
-            <img src="assets/payments/qr-fib.jpg" alt="FIB QR Code" class="w-40 h-40 object-contain" width="160" height="160" loading="lazy" />
+      <div id="payments-cards-showcase" class="payments-cards-showcase">
+      <div id="payment-glass-grid" class="payment-glass-grid grid grid-cols-1 lg:grid-cols-3 gap-6 w-full max-w-6xl mx-auto">
+        <article class="payment-glass-card payment-panel payment-panel--hub active" data-payment-panel="fib" data-phone-display="0773 979 0043" data-phone-raw="07739790043">
+          <div class="payment-glass-card__glow" aria-hidden="true"></div>
+          <header class="payment-glass-head">
+            <img src="assets/fib.png" alt="FIB Bank" class="payment-hub-logo" width="56" height="56" />
+            <h3 class="payment-hub-title" data-i18n="paymentFib">بانکی یەکەمی عێراق (FIB)</h3>
+          </header>
+          <div class="qr-scanner-pod">
+            <div class="qr-frame qr-frame--glass-pod">
+              <div class="qr-bracket qr-bracket--tl"></div>
+              <div class="qr-bracket qr-bracket--tr"></div>
+              <div class="qr-bracket qr-bracket--bl"></div>
+              <div class="qr-bracket qr-bracket--br"></div>
+              <img src="assets/payments/qr-fib.jpg" alt="FIB QR Code" class="qr-frame-img" width="176" height="176" loading="lazy" />
+            </div>
+            <p class="payment-qr-owner" dir="ltr">SHAZIAR WASHYAR</p>
           </div>
-
-          <p class="text-xs font-mono text-slate-400 mb-2" dir="ltr" data-i18n="paymentFibRef">PQ4R-XN5K-BEZE</p>
-          <p class="text-lg font-mono tracking-wider text-neon font-bold mb-4 payment-phone-display" dir="ltr">0751 545 3655</p>
-
-          <button type="button" class="copy-btn btn-neon-pill" data-copy="07515453655">
-            <span class="copy-tooltip" data-i18n="copied">کۆپی کرا!</span>
-            <i data-lucide="copy" class="w-4 h-4"></i>
-            <span data-i18n="copyNumber">کۆپیکردنی ژمارە</span>
-          </button>
-        </div>
-
-        <!-- Panel 2: FastPay -->
-        <div class="payment-panel" data-payment-panel="fastpay">
-          <img src="assets/fastpay.png" alt="FastPay" class="w-16 h-16 object-contain mb-2" width="64" height="64" />
-          <h3 class="font-bold text-base text-white mb-1" data-i18n="paymentFastpay">FastPay (فاست پەی)</h3>
-          
-          <div class="qr-frame">
-            <div class="qr-bracket qr-bracket--tl"></div>
-            <div class="qr-bracket qr-bracket--tr"></div>
-            <div class="qr-bracket qr-bracket--bl"></div>
-            <div class="qr-bracket qr-bracket--br"></div>
-            <img src="assets/payments/qr-fastpay.png" alt="FastPay QR Code" class="w-40 h-40 object-contain" width="160" height="160" loading="lazy" />
+          <p class="payment-glass-label" dir="ltr" data-i18n="paymentFibCaption">Orange Tech FIB</p>
+          <p class="text-xs font-mono text-slate-400" dir="ltr" data-i18n="paymentFibRef">PQ4R-XN5K-BEZE</p>
+          <div class="payment-glass-actions">
+            <p class="text-lg font-mono tracking-wider text-neon font-bold payment-phone-display" dir="ltr">0773 979 0043</p>
+            <button type="button" class="copy-btn btn-neon-pill w-full" data-copy="07739790043">
+              <span class="copy-tooltip" data-i18n="copied">کۆپی کرا ✓</span>
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span data-i18n="copyNumber">کۆپیکردنی ژمارە</span>
+            </button>
+            <div class="payment-hub-contact">
+              <a data-href-whatsapp data-wa-receipt="1" href="https://wa.me/9647739790043" class="btn-neon-pill w-full">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span data-i18n="paymentSendReceiptWa">واتسئاپ — ناردنی وەسڵ</span>
+              </a>
+              <a data-href-telegram href="#" class="btn-glass w-full">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span data-i18n="paymentSendReceiptTg">تێلێگرام — ناردنی وەسڵ</span>
+              </a>
+            </div>
           </div>
+        </article>
 
-          <p class="text-xs font-mono text-slate-400 mb-2" dir="ltr">Orange Tech FastPay</p>
-          <p class="text-lg font-mono tracking-wider text-neon font-bold mb-4 payment-phone-display" dir="ltr">0751 545 3655</p>
-
-          <button type="button" class="copy-btn btn-neon-pill" data-copy="07515453655">
-            <span class="copy-tooltip" data-i18n="copied">کۆپی کرا!</span>
-            <i data-lucide="copy" class="w-4 h-4"></i>
-            <span data-i18n="copyNumber">کۆپیکردنی ژمارە</span>
-          </button>
-        </div>
-
-        <!-- Panel 3: Qi Card -->
-        <div class="payment-panel" data-payment-panel="qi">
-          <img src="assets/qi-card.png" alt="Qi Card" class="w-16 h-16 object-contain mb-2" width="64" height="64" />
-          <h3 class="font-bold text-base text-white mb-1" data-i18n="paymentQi">Qi Card (ماستەرکارد)</h3>
-          
-          <div class="qr-frame">
-            <div class="qr-bracket qr-bracket--tl"></div>
-            <div class="qr-bracket qr-bracket--tr"></div>
-            <div class="qr-bracket qr-bracket--bl"></div>
-            <div class="qr-bracket qr-bracket--br"></div>
-            <img src="assets/payments/qr-qi.png" alt="Qi Card QR Code" class="w-40 h-40 object-contain" width="160" height="160" loading="lazy" />
+        <article class="payment-glass-card payment-panel payment-panel--hub active" data-payment-panel="fastpay" data-phone-display="0751 545 3655" data-phone-raw="07515453655">
+          <div class="payment-glass-card__glow" aria-hidden="true"></div>
+          <header class="payment-glass-head">
+            <img src="assets/fastpay.png" alt="FastPay" class="payment-hub-logo" width="56" height="56" />
+            <h3 class="payment-hub-title" data-i18n="paymentFastpay">فاست پەی (FastPay)</h3>
+          </header>
+          <div class="qr-scanner-pod">
+            <div class="qr-frame qr-frame--glass-pod">
+              <div class="qr-bracket qr-bracket--tl"></div>
+              <div class="qr-bracket qr-bracket--tr"></div>
+              <div class="qr-bracket qr-bracket--bl"></div>
+              <div class="qr-bracket qr-bracket--br"></div>
+              <img src="assets/payments/qr-fastpay.png" alt="FastPay QR" class="qr-frame-img" width="160" height="160" loading="lazy" />
+            </div>
+            <p class="payment-qr-owner" dir="ltr">SHAZIAR WASHYAR</p>
           </div>
+          <p class="payment-glass-label" dir="ltr" data-i18n="paymentFastpayCaption">Orange Tech FastPay</p>
+          <div class="payment-glass-actions">
+            <p class="text-lg font-mono tracking-wider text-neon font-bold payment-phone-display" dir="ltr">0751 545 3655</p>
+            <button type="button" class="copy-btn btn-neon-pill w-full" data-copy="07515453655">
+              <span class="copy-tooltip" data-i18n="copied">کۆپی کرا ✓</span>
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span data-i18n="copyNumber">کۆپیکردنی ژمارە</span>
+            </button>
+            <div class="payment-hub-contact">
+              <a data-href-whatsapp data-wa-receipt="1" href="https://wa.me/9647739790043" class="btn-neon-pill w-full">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span data-i18n="paymentSendReceiptWa">واتسئاپ — ناردنی وەسڵ</span>
+              </a>
+              <a data-href-telegram href="#" class="btn-glass w-full">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span data-i18n="paymentSendReceiptTg">تێلێگرام — ناردنی وەسڵ</span>
+              </a>
+            </div>
+          </div>
+        </article>
 
-          <p class="text-xs font-mono text-slate-400 mb-2" dir="ltr" data-i18n="paymentQiCaption">SHAZIAR WASHYAR</p>
-          <p class="text-lg font-mono tracking-wider text-neon font-bold mb-4 payment-phone-display" dir="ltr">0751 545 3655</p>
+        <article class="payment-glass-card payment-panel payment-panel--hub active" data-payment-panel="qi" data-phone-display="0751 545 3655" data-phone-raw="07515453655">
+          <div class="payment-glass-card__glow" aria-hidden="true"></div>
+          <header class="payment-glass-head">
+            <img src="assets/qi-card.png" alt="Qi Card" class="payment-hub-logo" width="56" height="56" />
+            <h3 class="payment-hub-title" data-i18n="paymentQi">کی کارد (Qi Card)</h3>
+          </header>
+          <div class="qr-scanner-pod">
+            <div class="qr-frame qr-frame--glass-pod">
+              <div class="qr-bracket qr-bracket--tl"></div>
+              <div class="qr-bracket qr-bracket--tr"></div>
+              <div class="qr-bracket qr-bracket--bl"></div>
+              <div class="qr-bracket qr-bracket--br"></div>
+              <img src="assets/payments/qr-qi.png" alt="Qi Card QR" class="qr-frame-img" width="160" height="160" loading="lazy" />
+            </div>
+            <p class="payment-qr-owner" dir="ltr">SHAZIAR WASHYAR</p>
+          </div>
+          <p class="payment-glass-label" dir="ltr" data-i18n="paymentQiCaption">Orange Tech Qi Card</p>
+          <div class="payment-glass-actions">
+            <p class="text-lg font-mono tracking-wider text-neon font-bold payment-phone-display" dir="ltr">0751 545 3655</p>
+            <button type="button" class="copy-btn btn-neon-pill w-full" data-copy="07515453655">
+              <span class="copy-tooltip" data-i18n="copied">کۆپی کرا ✓</span>
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span data-i18n="copyNumber">کۆپیکردنی ژمارە</span>
+            </button>
+            <div class="payment-hub-contact">
+              <a data-href-whatsapp data-wa-receipt="1" href="https://wa.me/9647739790043" class="btn-neon-pill w-full">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span data-i18n="paymentSendReceiptWa">واتسئاپ — ناردنی وەسڵ</span>
+              </a>
+              <a data-href-telegram href="#" class="btn-glass w-full">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span data-i18n="paymentSendReceiptTg">تێلێگرام — ناردنی وەسڵ</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+      </div>
 
-          <button type="button" class="copy-btn btn-neon-pill" data-copy="07515453655">
-            <span class="copy-tooltip" data-i18n="copied">کۆپی کرا!</span>
-            <i data-lucide="copy" class="w-4 h-4"></i>
-            <span data-i18n="copyNumber">کۆپیکردنی ژمارە</span>
-          </button>
+      <div class="payment-notice-card" role="alert">
+        <span class="payment-notice-accent" aria-hidden="true"></span>
+        <span class="payment-notice-icon"><i data-lucide="alert-triangle" class="w-5 h-5"></i></span>
+        <div class="payment-notice-body">
+          <p class="payment-notice-title" data-i18n="paymentNoticeTitle">تێبینی</p>
+          <p class="payment-notice-text" data-i18n="paymentAlert">تکایە پێشەکی پارە وەردەگیرێت بۆ زۆربەی کارەکان، بۆیە وێنەی وەسڵەکەت لەگەڵ داواکارییەکەت بنێرە.</p>
         </div>
       </div>
+
+      <div class="payments-horizon-wave" aria-hidden="true"></div>
     </section>
 
-    <!-- Footer & Developer Bio -->
-    <footer class="pt-12 pb-24 text-center max-w-3xl mx-auto reveal-on-scroll">
-      <div class="avatar-ring avatar-ring--premium w-20 h-20 mx-auto mb-4">
-        <div class="avatar-ring-inner w-full h-full p-1">
-          <img src="assets/logo.jpg" alt="Shazyar Wshyar - Orange Tech" class="w-full h-full object-cover rounded-full" width="80" height="80" />
+    <!-- Footer — Multi-column Agency -->
+    <footer id="site-footer" class="site-footer">
+      <div class="site-footer-grid">
+        <div class="site-footer-brand">
+          <div class="avatar-ring avatar-ring--premium w-16 h-16 mb-4">
+            <div class="avatar-ring-inner w-full h-full p-1">
+              <img src="assets/logo.jpg" alt="Orange Tech" class="w-full h-full object-cover rounded-full" width="64" height="64" />
+            </div>
+          </div>
+          <h2 class="footer-brand-title" data-i18n="footerTitle">شازیار وشیار — Orange Tech</h2>
+          <p class="footer-brand-badge" data-i18n="footerBadge">دامەزرێنەر و گەشەپێدەری فول ستاک &amp; پسپۆڕی دیجیتاڵ مارکێتینگ</p>
+          <p class="footer-brand-bio" data-i18n="footerBio">بە ئەزموونی زیاتر لە ٤ ساڵ خزمەتکردنی بەردەوام لە بواری سۆشیاڵ میدیا، ڕێکلامی بەهێز (سپۆنسەر)، گەشەپێدانی سیستم و فێرکردنی سەدان فێرخواز لە کۆرسە پیشەییەکانماندا.</p>
+        </div>
+        <nav class="site-footer-links" aria-label="Quick section links">
+          <h3 class="footer-col-title" data-i18n="footerNavTitle">بەشەکان</h3>
+          <ul>
+            <li><a href="#home" data-scroll-to="home" data-i18n="navHome">سەرەتا</a></li>
+            <li><a href="#section-services" data-scroll-to="section-services" data-i18n="tabServices">خزمەتگوزارییەکان</a></li>
+            <li><a href="#section-courses" data-scroll-to="section-courses" data-i18n="tabCourses">کۆرسەکان</a></li>
+            <li><a href="#section-feedbacks" data-scroll-to="section-feedbacks" data-i18n="tabFeedbacks">ئەنجام و فیدباک</a></li>
+            <li><a href="#section-payments" data-scroll-to="section-payments" data-i18n="tabPayments">پارەدان</a></li>
+          </ul>
+        </nav>
+        <div class="site-footer-stack">
+          <h3 class="footer-col-title" data-i18n="techStackTitle">تەکنەلۆژیا و کەرەستە بەکارهاتووەکان</h3>
+          <p class="footer-stack-line">Next.js / React • Node.js • PostgreSQL • AI</p>
+          <div class="footer-tech-stack flex flex-wrap gap-2">
+            <span class="tech-pill">Next.js</span>
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">PostgreSQL</span>
+            <span class="tech-pill">AI</span>
+          </div>
         </div>
       </div>
-
-      <h2 class="text-white font-bold text-xl sm:text-2xl mb-1" data-i18n="footerTitle">شازیar وشیار — Orange Tech</h2>
-      
-      <p class="text-xs sm:text-sm text-orange-400 font-semibold mb-5" data-i18n="footerBadge">
-        دامەزرێنەر و گەشەپێدەری فول ستاک &amp; پسپۆڕی دیجیتاڵ مارکێتینگ
-      </p>
-
-      <p class="text-sm text-slate-300 leading-relaxed max-w-xl mx-auto mb-6" data-i18n="footerBio">
-        بە ئەزموونی زیاتر لە ٤ ساڵ خزمەتکردنی بەردەوام لە بواری سۆشیاڵ میدیا، ڕێکلامی بەهێز (سپۆنسەر)، گەشەپێدانی سیستم و فێرکردنی سەدان فێرخواز لە کۆرسە پیشەییەکانماندا.
-      </p>
-
-      <!-- Tech Stack Badges -->
-      <div class="mb-8">
-        <h3 class="text-xs font-semibold text-slate-400 mb-3 tracking-wide" data-i18n="techStackTitle">تەکنەلۆژیا و کەرەستە بەکارهاتووەکان</h3>
-        <div class="footer-tech-stack flex flex-wrap justify-center gap-2 max-w-md mx-auto">
-          <span class="tech-pill">Next.js 14</span>
-          <span class="tech-pill">React</span>
-          <span class="tech-pill">TypeScript</span>
-          <span class="tech-pill">Tailwind CSS</span>
-          <span class="tech-pill">Node.js</span>
-          <span class="tech-pill">Meta Ads Manager</span>
-          <span class="tech-pill">Cloudflare</span>
-          <span class="tech-pill">PostgreSQL</span>
-        </div>
-      </div>
-
-      <!-- Live status + Location + Copyright -->
-      <div class="flex flex-col items-center gap-2 pt-6 border-t border-white/[0.06] text-xs text-slate-400">
-        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-medium">
-          <span class="relative flex h-2 w-2">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-          </span>
-          <span data-i18n="availableStatus">ئامادەم بۆ وەرگرتنی پرۆژەی نوێ</span>
-        </div>
-
-        <p class="flex items-center gap-1.5 mt-2">
+      <div class="site-footer-bottom">
+        <p class="flex items-center justify-center gap-1.5">
           <i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-500"></i>
           <span data-i18n="footerLocation">عێراق — کوردستان، سلێمانی (Sulaymaniyah, Kurdistan)</span>
         </p>
-
         <p data-i18n="footerCopyright">© 2026 تەواوی مافەکان پارێزراوە بۆ Orange Tech | شازیار وشیار</p>
       </div>
     </footer>
 
   </main>
 
-  <!-- macOS-Style Floating Dock -->
-  <nav id="bottom-floating-nav" class="bottom-nav" aria-label="Quick Actions Dock">
-    <a data-href-whatsapp href="https://wa.me/9647739790043" target="_blank" rel="noopener noreferrer" class="nav-action nav-action--whatsapp">
-      <span class="nav-action-icon" aria-hidden="true">
-        <i data-lucide="message-circle" class="w-5 h-5"></i>
-      </span>
-      <span class="nav-action-label" data-i18n="navWhatsapp">واتسئاپ</span>
-    </a>
+  <div id="modal-portal-root" aria-hidden="true">
+  <!-- Service detail modal -->
+  <div id="modal-service" class="modal-backdrop modal-portal-layer" role="dialog" aria-modal="true" aria-labelledby="modal-service-title">
+    <div class="modal-panel modal-panel--sheet">
+      <div class="modal-sheet-header">
+        <h3 id="modal-service-title" class="modal-sheet-title"></h3>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <p id="modal-service-desc" class="modal-sheet-desc"></p>
+      <ul id="modal-service-features" class="feature-checklist modal-feature-list"></ul>
+      <div class="modal-sheet-actions">
+        <a id="modal-service-wa" data-href-whatsapp href="#" class="btn-neon-pill w-full" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span data-i18n="serviceCta">داواکردنی خزمەتگوزاری</span>
+        </a>
+      </div>
+    </div>
+  </div>
 
-    <a data-href-telegram href="#" target="_blank" rel="noopener noreferrer" class="nav-action nav-action--telegram">
-      <span class="nav-action-icon" aria-hidden="true">
-        <i data-lucide="send" class="w-5 h-5"></i>
-      </span>
-      <span class="nav-action-label" data-i18n="navTelegram">تێلێگرام</span>
-    </a>
-
-    <a href="#home" id="btn-home" class="nav-action nav-action--home">
-      <span class="nav-action-icon" aria-hidden="true">
-        <i data-lucide="home" class="w-5 h-5"></i>
-      </span>
-      <span class="nav-action-label" data-i18n="navHome">سەرەتا</span>
-    </a>
-  </nav>
+  <!-- Course enrollment modal -->
+  <div id="modal-course" class="modal-backdrop modal-portal-layer" role="dialog" aria-modal="true" aria-labelledby="modal-course-title">
+    <div class="modal-panel modal-panel--sheet">
+      <div class="modal-sheet-header">
+        <h3 id="modal-course-title" class="modal-sheet-title"></h3>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <p id="modal-course-price" class="course-price-pill modal-price"></p>
+      <p id="modal-course-desc" class="modal-sheet-desc"></p>
+      <p class="text-xs text-slate-400 mb-4" data-i18n="courseEnrollHint">پەیوەندی خێرا لە ڕێگەی واتسئاپ / تێلێگرام یان پارەدان بە FIB</p>
+      <div class="modal-sheet-actions grid grid-cols-1 sm:grid-cols-2 gap-2">
+        <a id="modal-course-wa" data-href-whatsapp href="#" class="btn-neon-pill w-full" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span data-i18n="whatsapp">واتسئاپ</span>
+        </a>
+        <a id="modal-course-tg" data-href-telegram href="#" class="btn-glass w-full" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span data-i18n="telegram">تێلێگرام</span>
+        </a>
+        <a href="#section-payments" class="btn-glass w-full sm:col-span-2" data-scroll-to="section-payments" data-modal-close-payment>
+          <i data-lucide="credit-card" class="w-4 h-4"></i>
+          <span data-i18n="coursePayFib">زانیاری پارەدانی FIB</span>
+        </a>
+      </div>
+    </div>
+  </div>
 
   <!-- Lightbox Modal for Sponsor Proofs -->
-  <div id="modal-lightbox" class="modal-backdrop" role="dialog" aria-modal="true">
-    <div class="modal-panel">
-      <button type="button" class="modal-close" data-modal-close aria-label="Close modal">
-        <i data-lucide="x" class="w-5 h-5"></i>
-      </button>
-      <img id="lightbox-img" src="" alt="Enlarged view" />
-      <p id="lightbox-caption" class="text-center text-sm mt-3 text-slate-300 font-medium"></p>
-    </div>
+  <div id="modal-lightbox" class="modal-backdrop modal-portal-layer lightbox-root" role="dialog" aria-modal="true" aria-label="Campaign lightbox">
+    <button type="button" class="lightbox-close" data-modal-close aria-label="Close lightbox">✕</button>
+    <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-nav--prev" aria-label="Previous image">
+      <i data-lucide="chevron-left" class="w-6 h-6 rtl:block ltr:hidden"></i>
+      <i data-lucide="chevron-right" class="w-6 h-6 ltr:block rtl:hidden"></i>
+    </button>
+  <button type="button" id="lightbox-next" class="lightbox-nav lightbox-nav--next" aria-label="Next image">
+      <i data-lucide="chevron-right" class="w-6 h-6 ltr:block rtl:hidden"></i>
+      <i data-lucide="chevron-left" class="w-6 h-6 rtl:block ltr:hidden"></i>
+    </button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="Enlarged campaign view" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
   </div>
 
 </body>

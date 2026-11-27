@@ -1,0 +1,286 @@
+/* Mobile-first brand presentation — hero logo aura + compact header */
+
+.hero-emblem-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0.65rem auto 0.85rem;
+  padding: 0.5rem 0;
+  min-height: clamp(6.5rem, 28vw, 8.75rem);
+}
+
+.hero-logo-stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(11rem, 58vw, 16rem);
+  height: clamp(11rem, 58vw, 16rem);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-logo-aura {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  transform: translate3d(0, 0, 0);
+  animation: hero-logo-aura-breathe 7.5s ease-in-out infinite;
+}
+
+.hero-logo-aura--orange {
+  inset: 8%;
+  background: radial-gradient(circle at 42% 44%, rgba(255, 107, 0, 0.72), rgba(255, 107, 0, 0.12) 58%, transparent 72%);
+  filter: blur(28px);
+  -webkit-filter: blur(28px);
+  opacity: 0.88;
+}
+
+.hero-logo-aura--gold {
+  inset: 14%;
+  background: radial-gradient(circle at 55% 48%, rgba(255, 196, 120, 0.55), rgba(255, 140, 0, 0.08) 62%, transparent 76%);
+  filter: blur(22px);
+  -webkit-filter: blur(22px);
+  opacity: 0.75;
+  animation-delay: -2.2s;
+}
+
+.hero-logo-aura--blue {
+  inset: 2% 18% 18% 2%;
+  background: radial-gradient(circle at 78% 32%, rgba(56, 189, 248, 0.42), transparent 64%);
+  filter: blur(32px);
+  -webkit-filter: blur(32px);
+  opacity: 0.55;
+  animation-delay: -4s;
+}
+
+.hero-logo-aura--violet {
+  inset: 18% 2% 2% 18%;
+  background: radial-gradient(circle at 22% 68%, rgba(168, 85, 247, 0.4), transparent 62%);
+  filter: blur(34px);
+  -webkit-filter: blur(34px);
+  opacity: 0.5;
+  animation-delay: -5.5s;
+}
+
+.hero-logo-aura--halo {
+  inset: -6%;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 180, 110, 0.28);
+  background: radial-gradient(circle, transparent 58%, rgba(255, 107, 0, 0.08) 72%, transparent 78%);
+  filter: blur(1px);
+  opacity: 0.9;
+  animation: hero-logo-halo-pulse 5s ease-in-out infinite;
+}
+
+@keyframes hero-logo-aura-breathe {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(0, -4px, 0) scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes hero-logo-halo-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.78;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+#home .hero-logo-frame {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  border: 1.5px solid rgba(255, 176, 96, 0.55);
+  background: radial-gradient(circle at 50% 35%, #141824 0%, #0a0d14 100%);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.12),
+    0 0 22px rgba(255, 107, 0, 0.42),
+    0 0 42px rgba(255, 140, 0, 0.22),
+    0 0 56px rgba(168, 85, 247, 0.14),
+    0 12px 32px rgba(0, 0, 0, 0.45);
+  animation: hero-logo-neon-soft 6s ease-in-out infinite;
+}
+
+#home .hero-logo-frame::before {
+  display: block !important;
+  content: "" !important;
+  position: absolute;
+  inset: -5px;
+  border-radius: inherit;
+  z-index: -1;
+  background: conic-gradient(
+    from 200deg,
+    rgba(255, 107, 0, 0.55),
+    rgba(56, 189, 248, 0.35),
+    rgba(168, 85, 247, 0.4),
+    rgba(255, 196, 120, 0.5),
+    rgba(255, 107, 0, 0.55)
+  );
+  opacity: 0.45;
+  filter: blur(10px);
+  animation: hero-logo-ring-spin 14s linear infinite;
+}
+
+#home .hero-logo-frame img {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes hero-logo-neon-soft {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(56, 189, 248, 0.12),
+      0 0 20px rgba(255, 107, 0, 0.38),
+      0 0 38px rgba(255, 140, 0, 0.2),
+      0 0 52px rgba(168, 85, 247, 0.12),
+      0 12px 32px rgba(0, 0, 0, 0.45);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1px rgba(56, 189, 248, 0.22),
+      0 0 28px rgba(255, 107, 0, 0.52),
+      0 0 48px rgba(255, 196, 120, 0.28),
+      0 0 62px rgba(124, 58, 237, 0.18),
+      0 14px 36px rgba(0, 0, 0, 0.5);
+  }
+}
+
+@keyframes hero-logo-ring-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 767px) {
+  #home.hero-executive {
+    padding-top: 0.35rem;
+  }
+
+  #home .hero-code-scene__ambient {
+    animation-duration: 13s;
+  }
+
+  .hero-emblem-wrap {
+    margin-top: 0.25rem;
+    min-height: clamp(7rem, 34vw, 9.25rem);
+  }
+
+  .hero-logo-stage {
+    width: clamp(12rem, 64vw, 17rem);
+    height: clamp(12rem, 64vw, 17rem);
+  }
+
+  .status-badge-available.hero-agency-badge {
+    margin-bottom: 0.15rem;
+    font-size: 0.68rem;
+    max-width: calc(100% - 1rem);
+  }
+}
+
+@media (max-width: 900px) {
+  .header-pill-wrap {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .header-pill {
+    gap: 0.45rem 0.55rem;
+    padding: 0.48rem 0.55rem 0.52rem;
+  }
+
+  .header-pill .site-header-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    max-width: none;
+  }
+
+  .header-pill .site-header-brand-text.brand-title-split {
+    flex-direction: row !important;
+    white-space: nowrap !important;
+  }
+
+  .header-pill .site-header-logo {
+    width: 2.35rem;
+    height: 2.35rem;
+    border-radius: 9999px;
+    box-shadow:
+      0 0 0 1px rgba(255, 140, 0, 0.35),
+      0 0 12px rgba(255, 107, 0, 0.35),
+      0 0 20px rgba(56, 189, 248, 0.12);
+  }
+
+  .header-pill .site-header-brand-text .text-sm {
+    font-size: 0.8rem;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+  }
+
+  .header-pill-end {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.35rem;
+    flex-wrap: nowrap;
+  }
+
+  .header-pill .lang-switch {
+    padding: 0.15rem;
+    gap: 0.1rem;
+  }
+
+  .header-pill .lang-btn {
+    padding: 0.22rem 0.42rem;
+    font-size: 0.62rem;
+    min-width: 0;
+  }
+
+  .header-pill .header-nav-link--cta {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.28rem 0.55rem;
+    font-size: 0.6rem;
+    line-height: 1.1;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+}
+
+@media (max-width: 380px) {
+  .header-pill .site-header-brand {
+    max-width: 44vw;
+  }
+
+  .header-pill .site-header-brand-text .text-sm {
+    font-size: 0.74rem;
+  }
+
+  .header-pill .lang-btn {
+    padding: 0.2rem 0.34rem;
+    font-size: 0.58rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-logo-aura,
+  .hero-logo-aura--halo,
+  #home .hero-logo-frame,
+  #home .hero-logo-frame::before,
+  #home .hero-code-scene__ambient {
+    animation: none !important;
+  }
+}

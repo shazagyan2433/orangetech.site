@@ -1,0 +1,88 @@
+/* Payment QR cards — static showcase root + diagonal scroll cascade */
+
+.payments-cards-showcase {
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0;
+  position: relative;
+  transform: none !important;
+}
+
+#section-payments #payment-glass-grid {
+  perspective: none;
+  transform: none !important;
+}
+
+#section-payments .payment-glass-card.is-pay-cascade,
+html.motion #section-payments .payment-glass-card.is-pay-cascade.payment-panel {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  filter: none !important;
+  overflow: visible;
+  opacity: 0;
+  transform: none !important;
+  padding: 0 !important;
+}
+
+#section-payments .payment-glass-card.is-pay-cascade.is-pay-settled {
+  opacity: 1 !important;
+}
+
+.payment-seq-reveal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 1.35rem 1.15rem 1.4rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(180deg, #141a2c 0%, #0d111e 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: translate3d(50px, -55px, 0) rotate(-6deg);
+  transform-origin: 88% 0%;
+  will-change: transform, opacity;
+}
+
+html[dir="rtl"] .payment-seq-reveal {
+  transform: translate3d(-50px, -55px, 0) rotate(-6deg);
+  transform-origin: 12% 0%;
+}
+
+.payment-seq-reveal,
+.payment-seq-reveal * {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  transition: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.payment-seq-reveal .qr-frame-img {
+  image-rendering: auto;
+  transform: translateZ(0);
+}
+
+.payment-seq-reveal.is-pay-settled,
+#section-payments .payment-glass-card.is-pay-settled .payment-seq-reveal {
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #section-payments .payment-glass-card.is-pay-cascade {
+    opacity: 1 !important;
+  }
+
+  .payment-seq-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

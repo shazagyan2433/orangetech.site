@@ -1,0 +1,162 @@
+/* Scroll-linked cards — static outer shell, GPU motion on inner only */
+
+.scroll-card-shell {
+  transform: none !important;
+  transform-style: flat;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.scroll-card-motion {
+  height: auto;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transform: perspective(920px) translate3d(0, 0, 0) scale(1) rotateX(0deg);
+  transform-origin: center center;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  will-change: transform;
+  opacity: 1;
+}
+
+.scroll-card-shell.service-tech-card--compact,
+.scroll-card-shell.service-tech-card {
+  height: fit-content;
+  align-self: start;
+}
+
+html.scroll-visuals-static .scroll-card-shell {
+  transform: none !important;
+  opacity: 1 !important;
+  will-change: auto;
+}
+
+html.scroll-visuals-static .scroll-card-shell > .scroll-card-motion {
+  opacity: 1 !important;
+}
+
+html.scroll-visuals-static .services-trust-manifest,
+html.scroll-visuals-static .services-trust-panel,
+html.scroll-visuals-static .feedback-stage-card,
+html.scroll-visuals-static .feedback-card-clean {
+  transform: none !important;
+  opacity: 1 !important;
+  will-change: auto;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+html.scroll-visuals-static .scroll-card-shell.service-tech-card,
+html.scroll-visuals-static .scroll-card-shell.course-tech-card,
+html.scroll-visuals-static .scroll-card-shell.payment-glass-card,
+html.scroll-visuals-static .scroll-card-shell.hero-capability-card {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.scroll-card-shell.is-card-glide-lit {
+  border-color: rgba(255, 107, 0, 0.72) !important;
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(255, 107, 0, 0.28),
+    0 0 28px rgba(255, 107, 0, 0.22) !important;
+}
+
+html.scroll-visuals-static .service-tech-card:hover,
+html.scroll-visuals-static .course-tech-card:hover,
+html.scroll-visuals-static .payment-glass-card:hover,
+html.scroll-visuals-static .hero-capability-card:hover {
+  border-color: rgba(255, 107, 0, 0.6) !important;
+}
+
+html.scroll-visuals-static #home .hero-copy-stage,
+html.scroll-visuals-static #home .hero-emblem-wrap,
+html.scroll-visuals-static #home .hero-stat-glass,
+html.scroll-visuals-static #home .hero-code-scene {
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+html.scroll-visuals-static .section-block {
+  --section-reveal: 1 !important;
+  opacity: 1 !important;
+}
+
+.scroll-card-motion > * {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+#section-services .services-equal-grid,
+#section-courses .courses-equal-grid {
+  perspective: 1200px;
+}
+
+#hero-ecosystem-strip,
+#hero-ecosystem-strip .hero-capability-card,
+#home .hero-stat-glass {
+  perspective: none !important;
+  transform: none !important;
+  transition: border-color 0.2s ease !important;
+}
+
+#home .hero-stat-glass:hover {
+  border-color: rgba(255, 107, 0, 0.6) !important;
+}
+
+#section-feedbacks .feedback-glide-track,
+#section-payments #payment-glass-grid {
+  perspective: none;
+}
+
+.scroll-card-shell.service-tech-card,
+.scroll-card-shell.course-tech-card,
+.scroll-card-shell.payment-glass-card,
+.scroll-card-shell.hero-capability-card,
+.scroll-card-shell.feedback-stage-card,
+.scroll-card-shell.feedback-card-clean {
+  background: linear-gradient(180deg, #141a2c 0%, #0d111e 100%) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.scroll-card-shell.service-tech-card:hover,
+.scroll-card-shell.course-tech-card:hover,
+.scroll-card-shell.payment-glass-card:hover {
+  transform: none !important;
+}
+
+.scroll-card-motion,
+.scroll-card-motion * {
+  transition: none !important;
+}
+
+.hero-capability-card {
+  transform-style: flat;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.hero-emblem-wrap {
+  transform-style: preserve-3d;
+  transform-origin: center center;
+}
+
+.services-trust-panel {
+  transform: none !important;
+}
+
+@media (min-width: 1024px) {
+  .header-pill-wrap {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .header-pill-wrap {
+    padding-left: 2.5rem !important;
+    padding-right: 2.5rem !important;
+  }
+}
