@@ -18,6 +18,10 @@ SITE_URL="${SITE_URL:-https://orangetech.site}" npm run build
 echo "[deploy] Syncing database schema..."
 npm run db:push
 
+echo "[deploy] Patching course prices & campaign proof titles..."
+npm run db:patch-courses
+npm run db:patch-feedbacks
+
 echo "[deploy] Zero-downtime PM2 reload..."
 pm2 reload ecosystem.config.cjs --update-env
 
