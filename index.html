@@ -84,9 +84,18 @@
   <link rel="stylesheet" href="styles/modal-portal.css" />
   <link rel="stylesheet" href="styles/card-action-buttons.css" />
 
-  <!-- Vendor Icons & Script -->
+  <!-- ESM import map (motion for scroll-linked.js) -->
+  <script type="importmap">
+    {
+      "imports": {
+        "motion": "./assets/vendor/motion.mjs"
+      }
+    }
+  </script>
+
+  <!-- Vendor Icons & Script (same order as production dist/) -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script type="module" src="script.js"></script>
 </head>
 <body class="font-sans font-rtl min-h-screen min-h-[100dvh] overflow-x-hidden max-w-[100vw] page-shell">
 
